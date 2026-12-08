@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js?v=3.0.0";
-import { delegate } from "../core/events.js?v=3.0.0";
+import { qs, qsa } from "../core/dom.js?v=4.0.0";
+import { delegate } from "../core/events.js?v=4.0.0";
 
 /**
  * Copies a promo code string to the clipboard with a safe fallback.

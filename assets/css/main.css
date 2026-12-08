@@ -1,18 +1,18 @@
 /* Pozitive Heating & Cooling — V3 Brand-Led Shared Entry Point */
 
-@import url("./base/reset.css?v=3.0.0");
-@import url("./base/variables.css?v=3.0.0");
-@import url("./base/typography.css?v=3.0.0");
+@import url("./base/reset.css?v=4.0.0");
+@import url("./base/variables.css?v=4.0.0");
+@import url("./base/typography.css?v=4.0.0");
 
-@import url("./layout/grid.css?v=3.0.0");
-@import url("./layout/announcement.css?v=3.0.0");
-@import url("./layout/header.css?v=3.0.0");
-@import url("./layout/footer.css?v=3.0.0");
+@import url("./layout/grid.css?v=4.0.0");
+@import url("./layout/announcement.css?v=4.0.0");
+@import url("./layout/header.css?v=4.0.0");
+@import url("./layout/footer.css?v=4.0.0");
 
-@import url("./components/button.css?v=3.0.0");
-@import url("./components/card.css?v=3.0.0");
-@import url("./components/dropdown.css?v=3.0.0");
-@import url("./components/floating-bar.css?v=3.0.0");
-@import url("./components/accordion.css?v=3.0.0");
-@import url("./components/tabs.css?v=3.0.0");
-@import url("./components/weather-motifs.css?v=3.0.0");
+@import url("./components/button.css?v=4.0.0");
+@import url("./components/card.css?v=4.0.0");
+@import url("./components/dropdown.css?v=4.0.0");
+@import url("./components/floating-bar.css?v=4.0.0");
+@import url("./components/accordion.css?v=4.0.0");
+@import url("./components/tabs.css?v=4.0.0");
+@import url("./components/weather-motifs.css?v=4.0.0");

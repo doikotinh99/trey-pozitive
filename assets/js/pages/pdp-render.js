@@ -1,11 +1,11 @@
 "use strict";
 
-import { qs, setText, createEl } from "../core/dom.js?v=3.0.0";
-import { getFallbackImage } from "../core/products-store.js?v=3.0.0";
-import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js?v=3.0.0";
-import { renderCatalogCards } from "./catalog-cards.js?v=3.0.0";
-import { getProductEditorial } from "./pdp-editorial.js?v=3.0.0";
-import { renderReviews } from "./pdp-reviews.js?v=3.0.0";
+import { qs, setText, createEl } from "../core/dom.js?v=4.0.0";
+import { getFallbackImage } from "../core/products-store.js?v=4.0.0";
+import { buildAltBanner, buildDiscontinuedStamp, buildEmployeePanel } from "../components/catalog-emp.js?v=4.0.0";
+import { renderCatalogCards } from "./catalog-cards.js?v=4.0.0";
+import { getProductEditorial } from "./pdp-editorial.js?v=4.0.0";
+import { renderReviews } from "./pdp-reviews.js?v=4.0.0";
 
 /**
  * Renders gallery thumbnails, stamps, and optional alternative item banner.

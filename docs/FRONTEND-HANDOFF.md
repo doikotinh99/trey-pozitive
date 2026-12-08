@@ -2,37 +2,38 @@
 
 Static pure HTML5 / CSS3 / ES6+ frontend package for **Pozitive Heating & Cooling, Inc.** (`209 Brook Forest Ave, Shorewood, IL 60404`).
 
-This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V3 "POSITIVELY DIFFERENT"** brand-led design system derived directly from `assets/images/logo.png` across all 12 pages:
-- **Brand-Led Palette (Logo-Derived, WCAG AA+ Verified):** Pozitive Purple (`#842DC0`), Deep Purple (`#4F147F`), Soft Lilac (`#F2E8FA`), Electric Lime (`#A6E51B` paired with Charcoal ink `#292333`), Leaf Green (`#58B92B` / `#1F5C11`), Pale Lime (`#F2F9DE`), Flame Orange (`#FF9700` paired with Charcoal ink `#292333`), Snow White (`#FFFFFF`), Soft Neutral (`#FAF8F4`), Charcoal Ink (`#292333`), and Muted Text (`#5A5366`).
+This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V4 "POSITIVELY DIFFERENT"** complete redesign specification (`pozitive_complete_redesign_spec_v4.md`) across all 12 pages:
+- **Brand-Led Palette (`--pozitive-*` Logo-Derived Tokens, WCAG AA+ Verified):** Pozitive Purple (`#842DC0`), Deep Purple (`#4F147F`), Soft Lilac (`#F2E8FA`), Electric Lime (`#A6E51B` paired with Charcoal ink `#292333`), Leaf Green (`#58B92B` / `#1F5C11`), Pale Lime (`#F2F9DE`), Flame Orange (`#FF9700` paired with Charcoal ink `#292333`), Snow White (`#FFFFFF`), Soft Neutral (`#FAF8F4`), Charcoal Ink (`#292333`), and Muted Text (`#5A5366`).
+- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=4.0.0`.
 - **Global Chrome:** Deep-Purple slim announcement bar + crisp white sticky header with supplied Pozitive logo, purple active underline, Flame-Orange 24/7 phone CTA, and accessible submenus + bold Deep-Purple user-intent footer with sweeping lime/orange ribbon motif + compact 2-action mobile contact bar (`Call 24/7`, `Contact`).
-- **Home (`index.html` — 10-Section V3 Narrative):**
-  1. Deep-to-Pozitive Purple Brand-Impact Hero (*"Comfort has a new attitude."*) with orbital ribbons, organic masked technician photo, and flame/snowflake emblem
+- **Home (`index.html` — 10-Section V4 Narrative):**
+  1. Deep-to-Pozitive Purple Brand-Impact Hero (*"Comfort has a new attitude."*) with orbital ribbons, organic masked technician photo, supplied Pozitive logo seal, and flame/snowflake/leaf emblem
   2. Full-width `HOT. COLD. FRESH. COMFORTABLE.` accessible CSS marquee (hover/focus pause + `prefers-reduced-motion` static fallback)
   3. Asymmetric Three Service Worlds (`HEATING` Flame-Orange dominant, `COOLING` Deep-Purple/Snow-White, `FRESH AIR` Pale-Lime/Leaf-Green)
-  4. *"Inside a more comfortable home"* full-width interior photo + airflow ribbon + 4 connected comfort nodes
-  5. *"The people behind the comfort"* asymmetric technician story + 3 proof anchors
+  4. *"Inside a more comfortable home"* full-width interior photo + airflow ribbon + 4 connected comfort nodes (*"Comfort is more than temperature. It's the air moving through every room."*)
+  5. *"The people behind the comfort"* asymmetric technician story
   6. Dedicated Sheet Metal feature (*"Made to fit. Built to flow."*)
   7. Bold Deep-Purple campaign poster offer (`$75 OFF`, `CLEANAIR75` with Copy Code)
-  8. *"Your neighbors. Your communities."* flowing typographic directory of 9 communities with Shorewood HQ highlight
+  8. *"Local roots. Real comfort."* compact typographic directory of 9 communities with Shorewood HQ highlight
   9. Customer Voice oversized editorial pull-quote + 2 compact neighbor excerpts (verbatim Mark D., Lauren & Brian T., Sandra K.)
   10. Flame-Orange final action (*"Let's get your comfort back."*)
 - **Equipment Showroom (`pages/products.html`):** Bold purple showroom masthead (*"Find the right system for your home."*), Homeowner View / Field Tech Portal mode switch, live search with clear button, sticky filter sidebar (mobile drawer), URL `?category=` persistence, 2-Column Grid / Spec Rows toggle, Illinois DOE North Region explainer, and Manual J sizing callout.
 - **Product Detail (`pages/product-detail.html`):** Contextual breadcrumb & role bar, 50/50 gallery & variant buy box, 4-column KPI strip, 3-panel technical accordion, verified reviews, Field Tech panel, and related equipment.
 - **Purpose-Built Inner Pages:**
-  - `pages/services.html`: Bold purple masthead, sticky numbered index (`01`–`08`), eight alternating visual chapters (Flame-Orange 24/7 Repair, Deep-Purple Maintenance, Leaf-Green IAQ, Blueprint Sheet Metal), and separated dealer/IAQ/repaired brand tiers.
-  - `pages/support.html`: Calm white/purple Answer Desk with prominent Gas/CO emergency safety banner, homeowner-safe troubleshooting accordion, 6 numbered editorial guides, and Product Knowledge on soft lilac.
-  - `pages/special-offers.html`: Purple campaign hero (*"Good comfort. Better offers."*), Deep-Purple featured `$75.00 Off` (`CLEANAIR75`) poster block, 4 isolated-print/copyable vouchers (`POZINSTALL100`, `CLEANAIR75`, `TUNEUP25`, `REPAIR20`), and Illinois utility rebate guidance with eligibility disclosure.
-  - `pages/financing.html`: Clean white/lilac intro, 3 payment paths (without fabricated rates/lenders), 4-step exploration timeline, eligible project types, accepted payments, and prominent credit-approval disclosure.
-  - `pages/about.html`: Editorial photo intro with purple/lime graphic accent, local story, 4 qualifications, oversized editorial pull-quote reviews, varied-size lightbox photo gallery, and 9-community Shorewood HQ directory.
+  - `pages/services.html`: Purple masthead (*"Comfort problems? Start with the right team."*), sticky numbered index (`01`–`08`), eight alternating visual chapters, and separated dealer/IAQ/repaired brand tiers.
+  - `pages/support.html`: Calm white/purple Answer Desk with airflow ribbon graphic, prominent Gas/CO emergency safety banner, homeowner-safe troubleshooting accordion (with explicit stop-and-call guidance), 6 numbered guides, Product Knowledge on soft lilac, and related resource links.
+  - `pages/special-offers.html`: Purple campaign hero (*"Good comfort. Better offers."*), Deep-Purple featured `$75.00 Off` (`CLEANAIR75`) poster block with IAQ link, 4 isolated-print/copyable vouchers (`POZINSTALL100`, `CLEANAIR75`, `TUNEUP25`, `REPAIR20`), Illinois utility rebate guidance with eligibility disclosure, and Phone/Financing/Services CTA.
+  - `pages/financing.html`: Clean white/lilac intro (*"A comfortable home should feel within reach."*), 3 payment paths (without fabricated rates/lenders), 4-step exploration timeline, eligible project types, accepted payments, and prominent APR/terms/credit-approval disclosure.
+  - `pages/about.html`: Editorial photo intro (*"Good people. Better home comfort."*) with purple/lime graphic accent, local story, 4 qualifications, oversized editorial pull-quote reviews, varied-size lightbox photo gallery, and 9-community Shorewood HQ directory.
   - `pages/contact.html`: Purple masthead (*"Talk to your local comfort team."*), Flame-Orange phone action, direct email, Google Maps directions link, and 5-point call preparation checklist.
   - `pages/glossary.html`: Live searchable HVAC glossary with topic filters + open editorial FAQ section.
-  - `pages/privacy-policy.html` & `pages/sitemap.html`: Clean editorial prose and verified route directory.
+  - `pages/privacy-policy.html` & `pages/sitemap.html`: Preserved legal copy and verified route directory.
 
 ## 1. Directory Structure
 
 ```text
 /
-  index.html                      # Home page (V3 Positively Different 10-section composition)
+  index.html                      # Home page (V4 Positively Different 10-section composition)
   favicon.svg                     # Brand SVG favicon
   pages/
     products.html                 # Equipment Showroom (32-field products.json + Field Tech Portal)
@@ -47,7 +48,7 @@ This branch maintains **100% schema parity** with the shared multi-branch HVAC b
     privacy-policy.html           # Privacy Policy
     sitemap.html                  # Verified Site Directory
   docs/
-    FRONTEND-HANDOFF.md           # This backend integration guide
+    FRONTEND-HANDOFF.md           # This backend integration & claims-review guide
   assets/
     data/
       products.json               # Shared BE HVAC_PRODUCTS JSON fixture (28 items, exact 32-field contract)
@@ -56,12 +57,12 @@ This branch maintains **100% schema parity** with the shared multi-branch HVAC b
       layout/                     # grid.css, announcement.css, header.css, footer.css
       components/                 # button.css, card.css, dropdown.css, floating-bar.css, accordion.css, tabs.css, weather-motifs.css, coupon.css, lightbox.css, catalog-emp.css
       pages/                      # home.css, home-divisions.css, home-sections.css, home-coverage.css, catalog-layout.css, catalog-filters.css, catalog-cards.css, product-detail.css, product-detail-buy.css, product-detail-sections.css, services.css, support.css, special-offers.css, financing.css, about.css, info-pages.css
-      main.css                    # Shared base, layout, and component imports
+      main.css                    # Shared base, layout, and component imports (?v=4.0.0)
     js/
       core/                       # config.js, dom.js, events.js, utils.js, products-store.js
       components/                 # menu.js, scroll-ui.js, accordion.js, tabs.js, coupon-print.js, lightbox.js, catalog-emp.js
       pages/                      # catalog-cards.js, catalog-helpers.js, catalog-page.js, pdp-editorial.js, pdp-reviews.js, pdp-render.js, product-detail.js, glossary.js
-      main.js                     # Application entry point
+      main.js                     # Application entry point (?v=4.0.0)
     icons/
       sprite.svg                  # SVG <symbol> icon sprite using currentColor
     images/                       # Pozitive logo.png, optimized .webp HVAC photography, and DOE regional map
@@ -89,10 +90,19 @@ Both `pages/products.html` and `pages/product-detail.html?id=<product.id>` fetch
 | `pages/about.html` | `<!-- BE: render customer reviews here -->`, `<!-- BE: render photo gallery items here -->` | Editorial story, qualifications, pull-quote reviews, lightbox gallery, 9-city area |
 | `pages/contact.html` | `<!-- BE: render direct contact channels here -->` | Direct Shorewood phone & email dispatch, directions & call prep checklist |
 
-## 4. Direct Contact & Lead Policy
+## 4. Owner Content Accuracy & Claims Review Log (V4 Section 16)
+
+Before final production publication, confirm the following items with the business owner:
+1. **Energy-savings percentage ("up to 50%"):** Earlier copy on `pages/products.html` and `pages/support.html` stated up to 50% savings vs. 65% AFUE furnaces; updated in V4 to neutral, qualified wording pending manufacturer/DOE baseline confirmation.
+2. **IAQ / GPS Plasma wording ("pathogens" & "without producing ozone"):** Earlier glossary copy on `pages/glossary.html` contained unverified pathogen-removal and zero-ozone wording; updated in V4 to neutral product language referencing manufacturer documentation.
+3. **Privacy Policy SMS reference (`pages/privacy-policy.html`):** Preserved verbatim per legal-copy policy (`"by phone, SMS, or email"`). No `sms:` CTA buttons are displayed on public pages unless SMS dispatch is confirmed by the owner.
+4. **Upfront flat-rate pricing wording:** Preserved where present on `pages/services.html`, `pages/products.html`, and `pages/product-detail.html`; confirm current pricing structure with the owner.
+5. **Coupon expiration dates (`12/31/2026`), customer reviews, and Amana/EPA credentials:** Preserved verbatim from source; verify ongoing validity prior to launch.
+
+## 5. Direct Contact & Lead Policy
 
 Zero `<form>` elements are rendered across public pages. Every primary conversion CTA connects homeowners directly to Shorewood dispatch via phone (`tel:+18159095272`) or email (`mailto:service@pozitivehvac.com`).
 
-## 5. Local Preview (IDE Live Server)
+## 6. Local Preview (IDE Live Server)
 
 Open the workspace in your IDE, right-click `index.html`, and choose **Open with Live Server** (typically served at `http://127.0.0.1:5500/index.html`). No Node build tools, bundlers, or Python HTTP servers are required.
