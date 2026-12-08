@@ -5,23 +5,18 @@ import { on, delegate } from "../core/events.js";
 import { getQueryParam } from "../core/utils.js";
 import { getRoleMode, setRoleMode, loadProducts, matchesCriteria, showToast } from "../core/products-store.js";
 import { renderCatalogCards, renderPagination } from "./catalog-cards.js";
-import { populateBrandSelect, renderActiveChips, renderCategoryDock, sortProducts, syncRoleUi } from "./catalog-helpers.js";
+import { populateBrandSelect, renderActiveChips, renderCategoryDock, sortProducts, syncCategoryQuery, syncRoleUi } from "./catalog-helpers.js";
 
 const ITEMS_PER_PAGE = 6;
 const FACET_KEYS = ["stage", "airflow", "afue", "width", "btu", "brand"];
 const CAT_MAP = {
-  "gas-furnaces": "furnaces",
-  "garage-heaters": "furnaces",
-  "air-conditioners": "systems",
-  "air-cleaners": "filters",
-  humidifiers: "filters",
-  dehumidifiers: "filters",
-  "uv-lights": "filters",
-  "water-heaters": "parts"
+  "gas-furnaces": "furnaces", "garage-heaters": "furnaces", "air-conditioners": "systems",
+  "air-cleaners": "filters", humidifiers: "filters", dehumidifiers: "filters",
+  "uv-lights": "filters", "water-heaters": "parts"
 };
 
 /**
- * Initializes Pozitive's Pro-Supply Left-Sidebar Showroom page (pages/products.html).
+ * Initializes Pozitive's Equipment Showroom page (pages/products.html).
  * @returns {Promise<void>}
  */
 export async function initCatalogPage() {
@@ -43,6 +38,8 @@ export async function initCatalogPage() {
   };
 
   populateBrandSelect(qs('[data-js="facet-brand"]', root), products, state.brand);
+  const searchInp = qs('[data-js="catalog-search"]', root);
+  const searchClear = qs('[data-js="search-clear"]', root);
 
   function syncSelectControls() {
     for (const key of FACET_KEYS) {
@@ -51,8 +48,8 @@ export async function initCatalogPage() {
     }
     const sortSel = qs('[data-js="catalog-sort"]', root);
     if (sortSel instanceof HTMLSelectElement) sortSel.value = state.sort;
-    const searchInp = qs('[data-js="catalog-search"]', root);
     if (searchInp instanceof HTMLInputElement) searchInp.value = state.search;
+    if (searchClear instanceof HTMLElement) searchClear.hidden = state.search.length === 0;
   }
 
   function getFiltered() {
@@ -70,6 +67,16 @@ export async function initCatalogPage() {
     renderCategoryDock(qs('[data-js="cat-dock"]', root), products, state.category);
     renderActiveChips(qs('[data-js="active-chips"]', root), state);
 
+    const errorEl = qs('[data-js="catalog-error"]', root);
+    const emptyEl = qs('[data-js="catalog-empty"]', root);
+    if (products.length === 0) {
+      setText(qs('[data-js="catalog-count"]', root), "Catalog unavailable");
+      if (errorEl) errorEl.hidden = false;
+      if (emptyEl) emptyEl.hidden = true;
+      return;
+    }
+    if (errorEl) errorEl.hidden = true;
+
     const sorted = sortProducts(getFiltered(), state.sort);
     const total = sorted.length;
     const totalPages = Math.max(1, Math.ceil(total / ITEMS_PER_PAGE));
@@ -81,8 +88,7 @@ export async function initCatalogPage() {
       qs('[data-js="catalog-count"]', root),
       total === 0 ? "0 systems matched" : `Showing ${start + 1}-${Math.min(start + ITEMS_PER_PAGE, total)} of ${total} systems`
     );
-    const empty = qs('[data-js="catalog-empty"]', root);
-    if (empty) empty.hidden = total > 0;
+    if (emptyEl) emptyEl.hidden = total > 0;
 
     renderCatalogCards(qs('[data-js="catalog-grid"]', root), slice, state.role, state.view);
     renderPagination(qs('[data-js="catalog-pagination"]', root), state.page, totalPages);
@@ -97,6 +103,7 @@ export async function initCatalogPage() {
 
   function resetAll() {
     Object.assign(state, { category: "all", stage: "all", airflow: "all", afue: "all", width: "all", btu: "all", brand: "all", search: "", sort: "default", page: 1 });
+    syncCategoryQuery("all");
     renderAll();
   }
 
@@ -116,13 +123,13 @@ export async function initCatalogPage() {
     state.role = btn.getAttribute("data-role") || "consumer";
     setRoleMode(state.role);
     renderAll();
-    const msg = state.role === "employee" ? "Field Tech mode unlocked: Shorewood depot trade pricing active." : "Public Homeowner Showroom active.";
-    showToast(msg, state.role === "employee" ? "success" : "info");
+    showToast(state.role === "employee" ? "Field Tech mode unlocked: Shorewood depot trade pricing active." : "Public Homeowner Showroom active.", state.role === "employee" ? "success" : "info");
   });
 
   delegate(root, "click", '[data-js="dock-cat"]', (_e, btn) => {
     state.category = btn.getAttribute("data-cat") || "all";
     state.page = 1;
+    syncCategoryQuery(state.category);
     renderAll();
   });
 
@@ -130,7 +137,8 @@ export async function initCatalogPage() {
     on(qs(`[data-js="facet-${key}"]`, root), "change", (e) => { state[key] = e.target.value; state.page = 1; renderAll(); });
   }
 
-  on(qs('[data-js="catalog-search"]', root), "input", (e) => { state.search = e.target.value; state.page = 1; renderAll(); });
+  on(searchInp, "input", (e) => { state.search = e.target.value; state.page = 1; renderAll(); });
+  on(searchClear, "click", () => { state.search = ""; state.page = 1; renderAll(); if (searchInp instanceof HTMLElement) searchInp.focus(); });
   on(qs('[data-js="catalog-sort"]', root), "change", (e) => { state.sort = e.target.value; state.page = 1; renderAll(); });
 
   delegate(root, "click", '[data-js="view-btn"]', (_e, btn) => {
@@ -142,6 +150,7 @@ export async function initCatalogPage() {
   delegate(root, "click", '[data-js="chip-clear"]', (_e, btn) => {
     const key = btn.getAttribute("data-key");
     if (key === "search") state.search = "";
+    else if (key === "category") { state.category = "all"; syncCategoryQuery("all"); }
     else if (key) state[key] = "all";
     state.page = 1;
     renderAll();

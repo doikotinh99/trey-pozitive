@@ -136,3 +136,17 @@ export function syncRoleUi(root, role) {
     btn.setAttribute("aria-pressed", String(active));
   }
 }
+
+/**
+ * Syncs the active equipment category to the browser URL query string.
+ * @param {string} category - Active category slug or "all".
+ * @returns {void}
+ */
+export function syncCategoryQuery(category) {
+  try {
+    const url = new URL(window.location.href);
+    if (!category || category === "all") url.searchParams.delete("category");
+    else url.searchParams.set("category", category);
+    window.history.replaceState({}, "", url.toString());
+  } catch { /* ignore history restrictions */ }
+}

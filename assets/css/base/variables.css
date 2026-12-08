@@ -1,83 +1,103 @@
-/* Design Tokens: Pozitive Heating & Cooling — Stitch Unified Design System */
+/* Design Tokens: Pozitive Heating & Cooling — V3 Brand-Led System (Logo-Derived) */
 
 :root {
-  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
-  --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
+  --text-xs: 0.8rem;
+  --text-sm: 0.92rem;
   --text-base: 1rem;
-  --text-lg: clamp(1rem, 0.96rem + 0.25vw, 1.125rem);
-  --text-xl: clamp(1.1875rem, 1.08rem + 0.5vw, 1.5rem);
-  --text-2xl: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
-  --text-3xl: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+  --text-lg: clamp(1.04rem, 0.98rem + 0.3vw, 1.18rem);
+  --text-xl: clamp(1.25rem, 1.12rem + 0.65vw, 1.68rem);
+  --text-2xl: clamp(1.7rem, 1.35rem + 1.6vw, 2.75rem);
+  --text-3xl: clamp(2.35rem, 1.65rem + 3.2vw, 4.35rem);
 
-  /* Brand Accent Tokens */
-  --color-brand-purple: #5b21b6;
-  --color-brand-purple-soft: #ebddff;
-  --color-on-brand-purple-soft: #250059;
-  --color-brand-orange: #c2571a;
-  --color-brand-orange-hover: #a94a15;
-  --color-brand-orange-soft: #ffede6;
-  --color-on-brand-orange-soft: #571f00;
-  --color-brand-lime: #8fd136;
-  --color-on-brand-lime: #102000;
-  --color-brand-lime-soft: #ecf3e7;
-  --color-on-brand-lime-soft: #1f3700;
+  /* Logo-Derived Brand Palette (WCAG AA+ Verified Pairings) */
+  --color-purple: #842dc0;
+  --color-purple-hover: #6d21a3;
+  --color-deep-purple: #4f147f;
+  --color-deep-purple-950: #380c5c;
+  --color-soft-lilac: #f2e8fa;
+  --color-lilac-border: #dec8f0;
 
-  /* Deep Violet Dark Anchors */
-  --color-deep-violet: #23123a;
-  --color-deep-violet-elevated: #392851;
-  --color-plum-950: #1c192c;
-  --color-plum-900: #23123a;
-  --color-plum-800: #392851;
-  --color-plum-700: #4c1d95;
+  --color-lime: #a6e51b;
+  --color-lime-hover: #94cf12;
+  --color-leaf-green: #58b92b;
+  --color-leaf-ink: #1f5c11;
+  --color-pale-lime: #f2f9de;
+  --color-lime-border: #cce592;
 
-  /* Backward-Compatible Brand Scale Mapped to Stitch Palette */
-  --color-violet-700: #5b21b6;
-  --color-violet-600: #5b21b6;
-  --color-violet-500: #7c3aed;
-  --color-violet-400: #c9c3dd;
-  --color-violet-100: #ebddff;
+  --color-flame: #ff9700;
+  --color-flame-hover: #e88600;
+  --color-warm-orange: #ffb52e;
+  --color-flame-soft: #fff2db;
+  --color-flame-ink: #7a3e00;
+  --color-flame-border: #ffd28a;
 
-  --color-lime-700: #1f3700;
-  --color-lime-600: #3f6212;
-  --color-lime-500: #65a30d;
-  --color-lime-400: #8fd136;
-  --color-lime-100: #ecf3e7;
+  --color-white: #ffffff;
+  --color-neutral: #faf8f4;
+  --color-charcoal: #292333;
+  --color-muted: #5a5366;
+  --color-border: #e5dfec;
+  --color-border-strong: #c9bfd6;
 
-  --color-flame-700: #a94a15;
-  --color-flame-600: #c2571a;
-  --color-flame-400: #8fd136;
-  --color-flame-100: #ffede6;
-
-  --color-ice-700: #0369a1;
-  --color-ice-600: #0284c7;
-  --color-ice-400: #38bdf8;
-  --color-ice-100: #eef6ff;
-
-  /* Light Tonal Surface Bands */
-  --color-bg: #ffffff;
-  --color-canvas: #f7f5fb;
-  --color-tint-lavender: #f7f5fb;
-  --color-tint-sage: #edf4e8;
-  --color-surface: #ffffff;
-  --color-border: #e6dffa;
-  --color-border-strong: #c9c3dd;
-  --color-border-cool: #e6dffa;
-
-  /* Typography Colors */
-  --color-text: #1c192c;
-  --color-text-muted: #484459;
-  --color-text-subtle: #484459;
+  /* Semantic Surface & Text Roles */
+  --color-bg: var(--color-neutral);
+  --color-surface: var(--color-white);
+  --color-text: var(--color-charcoal);
+  --color-text-muted: var(--color-muted);
   --color-text-inverse: #ffffff;
-  --color-text-inverse-muted: #c9c3dd;
+  --color-text-inverse-muted: #e5d8f2;
 
-  --color-success: #1f3700;
-  --color-error: #b91c1c;
-  --color-focus: #5b21b6;
+  --color-success: #1f5c11;
+  --color-success-soft: var(--color-pale-lime);
+  --color-on-success-soft: var(--color-leaf-ink);
+  --color-error: #b42318;
+  --color-error-soft: #fef0ef;
+  --color-focus: var(--color-purple);
 
-  /* Spacing & Layout */
+  /* Compatibility Aliases for Existing Catalog, PDP & Component Modules */
+  --color-ink: var(--color-charcoal);
+  --color-ink-deep: var(--color-deep-purple);
+  --color-ink-soft: var(--color-soft-lilac);
+  --color-navy: var(--color-deep-purple);
+  --color-navy-900: var(--color-deep-purple-950);
+  --color-navy-700: var(--color-purple);
+  --color-navy-soft: var(--color-soft-lilac);
+  --color-paper: var(--color-neutral);
+  --color-paper-warm: var(--color-soft-lilac);
+  --color-cream: var(--color-neutral);
+  --color-canvas: var(--color-neutral);
+  --color-sun: var(--color-lime);
+  --color-sun-hover: var(--color-lime-hover);
+  --color-sun-soft: var(--color-pale-lime);
+  --color-on-sun: var(--color-charcoal);
+  --color-tangerine: var(--color-flame);
+  --color-tangerine-cta: var(--color-purple);
+  --color-tangerine-hover: var(--color-purple-hover);
+  --color-tangerine-soft: var(--color-flame-soft);
+  --color-tangerine-ink: var(--color-flame-ink);
+  --color-coral: var(--color-flame);
+  --color-coral-strong: var(--color-purple);
+  --color-coral-hover: var(--color-purple-hover);
+  --color-coral-soft: var(--color-flame-soft);
+  --color-on-coral-soft: var(--color-flame-ink);
+  --color-sky: var(--color-purple);
+  --color-sky-ink: var(--color-deep-purple);
+  --color-cyan: var(--color-purple);
+  --color-cyan-strong: var(--color-deep-purple);
+  --color-cyan-soft: var(--color-soft-lilac);
+  --color-on-cyan-soft: var(--color-deep-purple);
+  --color-ice: var(--color-soft-lilac);
+  --color-ice-border: var(--color-lilac-border);
+  --color-border-cool: var(--color-lilac-border);
+  --color-leaf: var(--color-leaf-green);
+  --color-leaf-soft: var(--color-pale-lime);
+  --color-leaf-border: var(--color-lime-border);
+  --color-violet-700: var(--color-deep-purple);
+
+  /* Spacing Scale */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -86,21 +106,24 @@
   --space-6: 1.5rem;
   --space-8: 2rem;
   --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4.5rem;
+  --space-12: 3.5rem;
+  --space-16: 5rem;
 
-  --container-max: 77.5rem;
-  --radius-sm: 0.375rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --radius-xl: 1.5rem;
+  /* Expressive Radii & Container */
+  --container-max: 80rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.85rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
   --radius-full: 9999px;
 
-  /* Restrained Tonal Elevation */
-  --shadow-sm: 0 1px 2px rgba(28, 25, 44, 0.05);
-  --shadow-md: 0 8px 24px rgba(35, 18, 58, 0.08);
-  --shadow-flame: 0 2px 8px rgba(194, 87, 26, 0.2);
-  --shadow-violet: 0 2px 8px rgba(91, 33, 182, 0.18);
-  --transition-fast: 120ms ease-out;
-  --transition-panel: 200ms cubic-bezier(0.2, 0, 0, 1);
+  /* Crisp Purple-Tinted Elevation */
+  --shadow-sm: 0 2px 10px rgba(79, 20, 127, 0.06);
+  --shadow-md: 0 14px 32px rgba(79, 20, 127, 0.12);
+  --shadow-lg: 0 22px 48px rgba(56, 12, 92, 0.2);
+  --shadow-flame: 0 10px 24px rgba(255, 151, 0, 0.32);
+  --shadow-purple: 0 10px 24px rgba(132, 45, 192, 0.28);
+
+  --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-panel: 260ms cubic-bezier(0.22, 1, 0.36, 1);
 }

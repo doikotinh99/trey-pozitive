@@ -1,4 +1,4 @@
-/* Stitch Tonal Accordion List */
+/* Accessible Editorial Accordion */
 
 .accordion-list {
   display: flex;
@@ -7,79 +7,63 @@
 }
 
 .accordion-item {
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 1px solid var(--color-border);
-  background-color: var(--color-tint-lavender);
-  border-radius: var(--radius-md);
+  transition: border-color var(--transition-fast);
+}
+
+.accordion-item:hover {
+  border-color: var(--color-border-strong);
+}
+
+.accordion-item--safety {
+  border-color: var(--color-error);
+  background-color: var(--color-error-soft);
 }
 
 .accordion-item__trigger {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--space-4);
   width: 100%;
-  min-height: 3.25rem;
-  padding: var(--space-4);
+  min-height: 3.4rem;
+  padding: var(--space-4) var(--space-5);
   border: 0;
+  font-family: var(--font-display);
   font-size: var(--text-base);
-  font-weight: 700;
+  font-weight: 800;
   text-align: left;
-  color: var(--color-text);
+  color: var(--color-ink);
   background-color: transparent;
   cursor: pointer;
-  transition: color var(--transition-fast);
 }
 
-.accordion-item__trigger:hover {
-  color: var(--color-brand-purple);
-}
-
-.accordion-item__trigger[aria-expanded="true"] .icon {
-  transform: rotate(180deg);
-}
-
-.accordion-item__trigger .icon {
+.accordion-item__trigger svg {
   flex-shrink: 0;
-  color: var(--color-brand-purple);
+  color: var(--color-muted);
   transition: transform var(--transition-fast);
 }
 
+.accordion-item__trigger[aria-expanded="true"] svg {
+  color: var(--color-tangerine-cta);
+  transform: rotate(180deg);
+}
+
 .accordion-item__panel {
-  padding: 0 var(--space-4) var(--space-4);
+  padding: 0 var(--space-5) var(--space-5);
   font-size: var(--text-sm);
-  line-height: 1.65;
-  color: var(--color-text-muted);
+  line-height: 1.68;
+  color: var(--color-muted);
 }
 
 .accordion-item__panel[hidden] {
   display: none;
 }
 
-.accordion-item__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-top: var(--space-3);
-}
-
-.accordion-list--dark .accordion-item {
-  border-color: var(--color-deep-violet-elevated);
-  background-color: var(--color-deep-violet-elevated);
-}
-
-.accordion-list--dark .accordion-item__trigger {
-  color: var(--color-text-inverse);
-}
-
-.accordion-list--dark .accordion-item__trigger:hover {
-  color: var(--color-brand-lime);
-}
-
-.accordion-list--dark .accordion-item__trigger .icon {
-  color: var(--color-brand-lime);
-}
-
-.accordion-list--dark .accordion-item__panel {
-  color: var(--color-text-inverse-muted);
+.accordion-item__panel a {
+  font-weight: 700;
+  color: var(--color-sky-ink);
 }

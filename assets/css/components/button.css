@@ -1,207 +1,165 @@
-/* Stitch Pill Buttons, Floating Urgent Dispatch Pill, and Back-to-Top */
-
-.icon {
-  flex-shrink: 0;
-  width: 1.2rem;
-  height: 1.2rem;
-}
-
-.icon--lg {
-  width: 1.5rem;
-  height: 1.5rem;
-}
+/* Pozitive V3 Button & Link System (WCAG AA+ Contrast on Purple, Flame & Lime) */
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
-  max-width: 100%;
-  min-height: 2.75rem;
-  padding: 0.65rem 1.25rem;
-  border: 1px solid transparent;
+  flex-shrink: 0;
+  gap: 0.5rem;
+  min-height: 2.85rem;
+  padding: 0.62rem 1.35rem;
+  border: 2px solid transparent;
+  font-family: var(--font-display);
   font-size: var(--text-sm);
-  font-weight: 700;
-  line-height: 1.25;
-  text-align: center;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
   text-decoration: none;
   border-radius: var(--radius-full);
   cursor: pointer;
-  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), opacity var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
 }
 
 .btn--lg {
-  min-height: 3rem;
-  padding: 0.75rem 1.5rem;
-  font-size: var(--text-sm);
-}
-
-.btn--primary,
-.btn--accent {
-  color: var(--color-text-inverse);
-  background-color: var(--color-brand-orange);
-}
-
-.btn--primary:hover,
-.btn--accent:hover {
-  background-color: var(--color-brand-orange-hover);
-}
-
-.btn--violet {
-  color: var(--color-text-inverse);
-  background-color: var(--color-brand-purple);
-}
-
-.btn--violet:hover {
-  opacity: 0.92;
-}
-
-.btn--eco {
-  color: var(--color-on-brand-lime);
-  background-color: var(--color-brand-lime);
-}
-
-.btn--eco:hover {
-  opacity: 0.92;
-}
-
-.btn--dark {
-  color: var(--color-text-inverse);
-  background-color: var(--color-deep-violet);
-}
-
-.btn--dark:hover {
-  background-color: var(--color-brand-purple);
-}
-
-.btn--dark-elevated {
-  color: var(--color-text-inverse);
-  background-color: var(--color-deep-violet-elevated);
-}
-
-.btn--dark-elevated:hover {
-  background-color: var(--color-brand-purple);
-}
-
-.btn--secondary,
-.btn--outline {
-  border-color: var(--color-border-strong);
-  color: var(--color-brand-purple);
-  background-color: var(--color-surface);
-}
-
-.btn--secondary:hover,
-.btn--outline:hover {
-  background-color: var(--color-tint-lavender);
-  border-color: var(--color-brand-purple);
-}
-
-.btn--secondary-inverse {
-  border-color: var(--color-deep-violet-elevated);
-  color: var(--color-text-inverse);
-  background-color: var(--color-deep-violet-elevated);
-}
-
-.btn--secondary-inverse:hover {
-  background-color: var(--color-brand-purple);
+  min-height: 3.2rem;
+  padding: 0.78rem 1.65rem;
+  font-size: var(--text-base);
 }
 
 .btn--full {
   width: 100%;
 }
 
-.floating-call {
-  position: fixed;
-  right: 1rem;
-  bottom: 1rem;
-  z-index: 150;
+/* Primary Action: Flame Orange with High-Contrast Charcoal Ink */
+.btn--primary,
+.btn--flame {
+  color: var(--color-charcoal);
+  background-color: var(--color-flame);
+  box-shadow: var(--shadow-flame);
+}
+
+.btn--primary:hover,
+.btn--flame:hover {
+  background-color: var(--color-warm-orange);
+}
+
+/* Brand Purple Action */
+.btn--purple,
+.btn--navy,
+.btn--violet {
+  color: var(--color-white);
+  background-color: var(--color-purple);
+  box-shadow: var(--shadow-purple);
+}
+
+.btn--purple:hover,
+.btn--navy:hover,
+.btn--violet:hover {
+  background-color: var(--color-deep-purple);
+}
+
+/* Electric Lime Secondary Highlight (Dark Charcoal Text Only) */
+.btn--lime,
+.btn--sun {
+  color: var(--color-charcoal);
+  background-color: var(--color-lime);
+}
+
+.btn--lime:hover,
+.btn--sun:hover {
+  background-color: var(--color-lime-hover);
+}
+
+.btn--eco {
+  border-color: var(--color-leaf-ink);
+  color: var(--color-leaf-ink);
+  background-color: var(--color-pale-lime);
+}
+
+.btn--eco:hover {
+  color: var(--color-white);
+  background-color: var(--color-leaf-ink);
+}
+
+.btn--secondary {
+  border-color: var(--color-deep-purple);
+  color: var(--color-deep-purple);
+  background-color: transparent;
+}
+
+.btn--secondary:hover {
+  color: var(--color-white);
+  background-color: var(--color-deep-purple);
+}
+
+.btn--paper {
+  border-color: var(--color-border-strong);
+  color: var(--color-charcoal);
+  background-color: var(--color-white);
+}
+
+.btn--paper:hover {
+  border-color: var(--color-purple);
+  color: var(--color-deep-purple);
+  background-color: var(--color-soft-lilac);
+}
+
+.btn--secondary-inverse {
+  border-color: rgba(255, 255, 255, 0.72);
+  color: var(--color-white);
+  background-color: transparent;
+}
+
+.btn--secondary-inverse:hover {
+  color: var(--color-deep-purple);
+  background-color: var(--color-white);
+}
+
+.btn--copy {
+  border-color: var(--color-lilac-border);
+  color: var(--color-deep-purple);
+  background-color: var(--color-soft-lilac);
+}
+
+.btn--copy:hover {
+  border-color: var(--color-purple);
+}
+
+.btn--copy-done {
+  border-color: var(--color-leaf-ink);
+  color: var(--color-white);
+  background-color: var(--color-leaf-ink);
+}
+
+.text-action {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
-  padding: 0.55rem 1.1rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  gap: 0.45rem;
+  padding-bottom: 0.18rem;
+  border-bottom: 2.5px solid var(--color-purple);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 800;
   text-decoration: none;
-  color: var(--color-text-inverse);
-  background-color: var(--color-brand-orange);
-  border-radius: var(--radius-full);
-  box-shadow: var(--shadow-md);
-  transition: opacity var(--transition-panel), transform var(--transition-panel), background-color var(--transition-fast);
+  color: var(--color-deep-purple);
+  transition: color var(--transition-fast), border-color var(--transition-fast), gap var(--transition-fast);
 }
 
-.floating-call:hover {
-  background-color: var(--color-brand-orange-hover);
+.text-action:hover {
+  gap: 0.65rem;
+  color: var(--color-purple);
+  border-bottom-color: var(--color-flame);
 }
 
-.floating-call--hidden {
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(1rem);
+.text-action--inverse {
+  border-bottom-color: var(--color-lime);
+  color: var(--color-white);
 }
 
-.floating-call__icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.9rem;
-  height: 1.9rem;
-  background-color: rgba(255, 255, 255, 0.18);
-  border-radius: 50%;
-}
-
-.floating-call__meta {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.floating-call__label {
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.floating-call__number {
-  font-size: 0.88rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.back-to-top {
-  position: fixed;
-  right: 1rem;
-  bottom: 4.75rem;
-  z-index: 145;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  padding: 0;
-  border: 1px solid var(--color-deep-violet-elevated);
-  color: var(--color-text-inverse);
-  background-color: var(--color-deep-violet);
-  border-radius: 50%;
-  cursor: pointer;
-  transition: background-color var(--transition-fast);
-}
-
-.back-to-top:hover {
-  background-color: var(--color-brand-purple);
-}
-
-.back-to-top[hidden] {
-  display: none;
-}
-
-@media (min-width: 48rem) {
-  .btn {
-    padding: 0.65rem 1.4rem;
-  }
-
-  .btn--lg {
-    min-height: 3.15rem;
-    padding: 0.8rem 1.65rem;
-    font-size: var(--text-base);
-  }
+.text-action--inverse:hover {
+  color: var(--color-lime);
 }

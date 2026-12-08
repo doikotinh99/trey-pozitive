@@ -44,10 +44,24 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="scroll-progress" data-js="scroll-progress" aria-hidden="true"></div>
 
+  <div class="announcement-bar">
+    <div class="container announcement-bar__inner">
+      <div class="announcement-bar__left">
+        <svg class="icon announcement-bar__icon" width="15" height="15" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-bolt"></use></svg>
+        <span>24/7 Emergency HVAC Service</span>
+        <span class="announcement-bar__sep" aria-hidden="true">&bull;</span>
+        <span class="announcement-bar__meta">Shorewood, IL &amp; Will / Kendall County</span>
+        <span class="announcement-bar__sep" aria-hidden="true">&bull;</span>
+        <span class="announcement-bar__meta">Authorized Amana Dealer</span>
+      </div>
+      <a class="announcement-bar__phone" href="tel:+18159095272"><svg class="icon" width="14" height="14" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-phone"></use></svg><span>(815) 909-5272</span></a>
+    </div>
+  </div>
+
   <header class="site-header" data-js="site-header">
     <div class="container site-header__inner">
       <a class="site-header__brand" href="../index.html">
-        <img class="site-header__logo" src="../assets/images/logo.png" alt="Pozitive Heating and Cooling logo" width="500" height="500" fetchpriority="high">
+        <img class="site-header__logo" src="../assets/images/logo.png" alt="Pozitive Heating and Cooling, Inc." width="500" height="500" fetchpriority="high">
         <span class="site-header__brand-text">
           <span class="site-header__name">POZITIVE</span>
           <span class="site-header__sub"><span class="site-header__live-dot" aria-hidden="true"></span><span>Shorewood, IL &bull; 24/7</span></span>
@@ -96,6 +110,7 @@
               <li><a class="site-nav__sublink" href="./support.html#ask-expert" data-js="sub-link">Ask the Expert</a></li>
               <li><a class="site-nav__sublink" href="./support.html#troubleshooting" data-js="sub-link">Troubleshooting</a></li>
               <li><a class="site-nav__sublink" href="./support.html#product-knowledge" data-js="sub-link">Product Knowledge</a></li>
+              <li><a class="site-nav__sublink" href="./glossary.html" data-js="sub-link">HVAC Glossary &amp; FAQ</a></li>
             </ul>
           </li>
           <li class="site-nav__item" data-js="nav-item"><div class="site-nav__row"><a class="site-nav__link" href="./special-offers.html" data-js="nav-link">Offers</a></div></li>
@@ -103,7 +118,7 @@
           <li class="site-nav__item" data-js="nav-item">
             <div class="site-nav__row">
               <a class="site-nav__link" href="./about.html" data-js="nav-link">About</a>
-              <button type="button" class="site-nav__subtoggle" aria-expanded="false" aria-controls="submenu-about" aria-label="Toggle About Us submenu" data-js="submenu-toggle"><svg class="icon" width="15" height="15" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg></button>
+              <button type="button" class="site-nav__subtoggle" aria-expanded="false" aria-controls="submenu-about" aria-label="Toggle About submenu" data-js="submenu-toggle"><svg class="icon" width="15" height="15" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg></button>
             </div>
             <ul id="submenu-about" class="site-nav__submenu" data-js="submenu" hidden>
               <li><a class="site-nav__sublink" href="./contact.html" data-js="sub-link">Contact Us</a></li>
@@ -117,10 +132,10 @@
       </nav>
 
       <div class="site-header__controls">
-        <a class="call-badge" href="tel:+18159095272">
+        <a class="call-badge" href="tel:+18159095272" aria-label="Call 24/7 dispatch at (815) 909-5272">
           <span class="call-badge__icon"><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-phone"></use></svg></span>
           <span class="call-badge__text">
-            <span class="call-badge__label">24/7 Dispatch</span>
+            <span class="call-badge__label">Call 24/7</span>
             <span class="call-badge__num">(815) 909-5272</span>
           </span>
         </a>
@@ -196,8 +211,8 @@
                 <span class="tabular-nums">Call For Installed Quote: (815) 909-5272</span>
               </a>
               <div class="pdp-buy__subactions">
-                <a class="btn btn--violet btn--full" href="sms:+18159095272">Text Dispatch</a>
-                <a class="btn btn--secondary btn--full" href="./special-offers.html">View Coupons</a>
+                <a class="btn btn--paper btn--full" href="./financing.html">Financing Options</a>
+                <a class="btn btn--secondary btn--full" href="./special-offers.html">View Offers</a>
               </div>
             </div>
 
@@ -207,7 +222,7 @@
               <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-shield"></use></svg>
               <div>
                 <p class="pdp-dealer-box__title">Pozitive Certified Shorewood Installation</p>
-                <p class="pdp-dealer-box__meta">Includes ACCA Manual J sizing, custom sheet metal plenum transitions when needed, extended warranty enrollment, and startup balancing.</p>
+                <p class="pdp-dealer-box__meta">Includes ACCA Manual J sizing, custom sheet metal plenum transitions when needed, warranty registration assistance, and startup balancing.</p>
               </div>
             </div>
           </div>
@@ -225,7 +240,7 @@
     <section id="pdp-workspace-tabs" class="pdp-tabs-wrap" aria-labelledby="dossier-accordion-heading">
       <div class="container">
         <div class="pdp-dossier-head">
-          <span class="eyebrow-label">Technical Equipment Dossier</span>
+          <span class="eyebrow-tag">Technical Equipment Dossier</span>
           <h2 id="dossier-accordion-heading" class="section-heading">Specifications, Climate Guide &amp; Reviews</h2>
         </div>
 
@@ -293,45 +308,55 @@
 
     <section class="section" aria-labelledby="related-heading">
       <div class="container">
-        <span class="eyebrow-label">Matched Systems</span>
+        <span class="eyebrow-tag">Matched Systems</span>
         <h2 id="related-heading" class="section-heading">Related Equipment &amp; Essential Components</h2>
         <!-- BE: render related products here -->
         <div class="pdp-related-grid" data-js="pdp-related"></div>
       </div>
     </section>
+
+    <section class="section section--neutral" aria-labelledby="pdp-cta-heading">
+      <div class="container">
+        <aside class="brand-callout">
+          <div>
+            <h2 id="pdp-cta-heading" class="brand-callout__title">Want this unit sized for your Shorewood home?</h2>
+            <p class="brand-callout__text">Call Pozitive Heating &amp; Cooling, Inc. for Manual J load sizing, upfront flat-rate installation pricing, and utility rebate guidance.</p>
+          </div>
+          <div class="brand-callout__actions">
+            <a class="btn btn--purple btn--lg" href="tel:+18159095272"><span class="tabular-nums">Call (815) 909-5272</span></a>
+            <a class="btn btn--paper btn--lg" href="./products.html">Back to Showroom</a>
+          </div>
+        </aside>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-dispatch">
-      <div class="container footer-dispatch__inner">
-        <div>
-          <h2 class="footer-dispatch__title">Want This Unit Sized for Your Shorewood Home?</h2>
-          <p class="footer-dispatch__sub">Call Pozitive Heating &amp; Cooling, Inc. for upfront flat-rate installation and utility rebate guidance.</p>
-        </div>
-        <div class="footer-dispatch__actions">
-          <a class="btn btn--violet btn--lg" href="tel:+18159095272"><span class="tabular-nums">Call (815) 909-5272</span></a>
-          <a class="btn btn--secondary btn--lg" href="./products.html">Back to Showroom</a>
-        </div>
-      </div>
-    </div>
+    <svg class="footer-ribbon" viewBox="0 0 420 260" width="420" height="260" aria-hidden="true" focusable="false">
+      <path d="M20 220 C90 70 250 20 400 70" fill="none" stroke="#A6E51B" stroke-width="14" stroke-linecap="round"/>
+      <path d="M70 245 C160 120 280 90 410 135" fill="none" stroke="#FF9700" stroke-width="9" stroke-linecap="round"/>
+    </svg>
 
     <div class="container site-footer__main">
-      <div class="site-footer__grid">
-        <div class="site-footer__hq">
-          <div class="site-footer__brand-row">
-            <div class="site-footer__logo-wrap"><img class="site-footer__logo" src="../assets/images/logo.png" alt="Pozitive Heating and Cooling, Inc." width="500" height="500" loading="lazy"></div>
-            <div>
-              <h2 class="site-footer__brand-title">Pozitive Heating &amp; Cooling, Inc.</h2>
-              <p class="site-footer__desc">209 Brook Forest Ave, Shorewood, IL 60404</p>
-            </div>
+      <div class="site-footer__top">
+        <div class="site-footer__brand-block">
+          <div class="site-footer__logo-badge">
+            <img class="site-footer__logo" src="../assets/images/logo.png" alt="Pozitive Heating and Cooling, Inc." width="500" height="500" loading="lazy">
+            <div><h2 class="site-footer__brand-title">Pozitive Heating &amp; Cooling, Inc.</h2><p class="site-footer__brand-loc">209 Brook Forest Ave, Shorewood, IL 60404</p></div>
           </div>
-          <a class="site-footer__phone" href="tel:+18159095272"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-phone"></use></svg><span>(815) 909-5272</span></a>
-          <a class="site-footer__email" href="mailto:service@pozitivehvac.com"><svg class="icon" width="15" height="15" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-mail"></use></svg><span>service@pozitivehvac.com</span></a>
-          <p class="site-footer__hours">Mon - Fri: 6:00 AM - 5:00 PM &bull; 24/7 Emergency Service</p>
+          <p class="site-footer__tagline">Licensed &amp; insured Illinois HVAC contractors delivering heating, cooling, indoor air quality, and custom sheet metal fabrication.</p>
         </div>
+        <div class="site-footer__urgent">
+          <span class="site-footer__urgent-label">Need Help Now? 24/7 Dispatch</span>
+          <a class="site-footer__phone" href="tel:+18159095272"><svg class="icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-phone"></use></svg><span>(815) 909-5272</span></a>
+          <a class="site-footer__email" href="mailto:service@pozitivehvac.com"><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-mail"></use></svg><span>service@pozitivehvac.com</span></a>
+          <p class="site-footer__hours">Mon &ndash; Fri: 6:00 AM &ndash; 5:00 PM &bull; 24/7 Emergency Service</p>
+        </div>
+      </div>
 
+      <div class="site-footer__intents">
         <div>
-          <h2 class="site-footer__heading">Furnace / AC Services</h2>
+          <h2 class="site-footer__heading">Explore Comfort Services</h2>
           <ul class="site-footer__list">
             <li><a class="site-footer__link" href="./services.html#new-installation">New Installation</a></li>
             <li><a class="site-footer__link" href="./services.html#upgrade-replacement">Upgrade &amp; Replacement</a></li>
@@ -341,27 +366,25 @@
             <li><a class="site-footer__link" href="./services.html#sheet-metal-fabrication">Sheet Metal Fabrication</a></li>
           </ul>
         </div>
-
         <div>
-          <h2 class="site-footer__heading">Equipment Showroom</h2>
+          <h2 class="site-footer__heading">Equipment &amp; Savings</h2>
           <ul class="site-footer__list">
             <li><a class="site-footer__link" href="./products.html">All Equipment &amp; Parts</a></li>
             <li><a class="site-footer__link" href="./products.html?category=furnaces">Heating &amp; Gas Furnaces</a></li>
             <li><a class="site-footer__link" href="./products.html?category=systems">Cooling &amp; AC Systems</a></li>
             <li><a class="site-footer__link" href="./products.html?category=filters">Indoor Air Quality</a></li>
             <li><a class="site-footer__link" href="./products.html?category=thermostats">Thermostats &amp; Zoning</a></li>
-            <li><a class="site-footer__link" href="./products.html?category=parts">Water Heaters &amp; Parts</a></li>
+            <li><a class="site-footer__link" href="./special-offers.html">Special Offers &amp; Coupons</a></li>
+            <li><a class="site-footer__link" href="./financing.html">Financing Options</a></li>
           </ul>
         </div>
-
         <div>
-          <h2 class="site-footer__heading">Company &amp; Help</h2>
+          <h2 class="site-footer__heading">Support &amp; Local Company</h2>
           <ul class="site-footer__list">
-            <li><a class="site-footer__link" href="./support.html">Support &amp; Guides</a></li>
-            <li><a class="site-footer__link" href="./special-offers.html">Special Offers</a></li>
-            <li><a class="site-footer__link" href="./financing.html">Financing &amp; Payments</a></li>
+            <li><a class="site-footer__link" href="./support.html">Support &amp; 6 Guides</a></li>
             <li><a class="site-footer__link" href="./glossary.html">HVAC Glossary &amp; FAQ</a></li>
             <li><a class="site-footer__link" href="./about.html">About Pozitive</a></li>
+            <li><a class="site-footer__link" href="./about.html#service-area">9-City Service Area</a></li>
             <li><a class="site-footer__link" href="./contact.html">Contact Us</a></li>
           </ul>
         </div>
