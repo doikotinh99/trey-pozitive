@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js";
-import { delegate } from "../core/events.js";
+import { qs, qsa } from "../core/dom.js?v=3.0.0";
+import { delegate } from "../core/events.js?v=3.0.0";
 
 /**
  * Activates a tab button, displays its controlled panel, and syncs any optional Comfort Dial graphic.

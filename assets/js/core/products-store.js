@@ -1,8 +1,8 @@
 "use strict";
 
-import { API_ENDPOINTS } from "./config.js";
-import { createEl } from "./dom.js";
-import { readStorage, writeStorage } from "./utils.js";
+import { API_ENDPOINTS } from "./config.js?v=3.0.0";
+import { createEl } from "./dom.js?v=3.0.0";
+import { readStorage, writeStorage } from "./utils.js?v=3.0.0";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const ROLE_KEY = "hvac_user_role";

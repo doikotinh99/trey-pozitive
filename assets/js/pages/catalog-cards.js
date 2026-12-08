@@ -1,6 +1,6 @@
 "use strict";
 
-import { createEl } from "../core/dom.js";
+import { createEl } from "../core/dom.js?v=3.0.0";
 import {
   createIcon,
   getFallbackImage,
@@ -8,8 +8,8 @@ import {
   getProductSector,
   getProductStage,
   getProductWidth
-} from "../core/products-store.js";
-import { buildAltBanner, buildEmployeePanel } from "../components/catalog-emp.js";
+} from "../core/products-store.js?v=3.0.0";
+import { buildAltBanner, buildEmployeePanel } from "../components/catalog-emp.js?v=3.0.0";
 
 /**
  * Renders Stitch 2-Column Equipment Showroom cards (default) or horizontal spec rows.

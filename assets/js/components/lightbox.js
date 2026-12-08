@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, setText } from "../core/dom.js";
-import { on, delegate } from "../core/events.js";
+import { qs, setText } from "../core/dom.js?v=3.0.0";
+import { on, delegate } from "../core/events.js?v=3.0.0";
 
 /**
  * Initializes the accessible photo gallery lightbox modal on the About page.
