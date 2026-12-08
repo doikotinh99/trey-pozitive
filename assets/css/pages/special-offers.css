@@ -1,0 +1,189 @@
+/* Stitch Special Offers Page: Featured IAQ Promo, Redeem Steps, Rebates & CTA */
+
+.promo-feature {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  color: var(--color-text-inverse);
+  background-color: var(--color-deep-violet);
+  border-radius: var(--radius-xl);
+}
+
+.promo-feature__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+}
+
+.promo-feature__img {
+  max-height: 13.5rem;
+  object-fit: contain;
+}
+
+.redeem-grid,
+.rebates-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.redeem-card {
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-xl);
+}
+
+.redeem-card__step {
+  font-family: var(--font-mono);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-brand-purple);
+}
+
+.redeem-card__title {
+  margin-top: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.redeem-card__text {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.rebate-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background-color: var(--color-deep-violet-elevated);
+  border-radius: var(--radius-xl);
+}
+
+.rebate-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.rebate-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-brand-lime);
+  background-color: var(--color-deep-violet);
+  border-radius: var(--radius-md);
+}
+
+.rebate-card__title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text-inverse);
+}
+
+.rebate-card__text {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-inverse-muted);
+}
+
+.rebate-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.rebate-card__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--color-text-inverse-muted);
+}
+
+.rebate-card__item .icon {
+  color: var(--color-brand-lime);
+}
+
+.rebate-card__link {
+  margin-top: auto;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-brand-lime);
+}
+
+.rebate-card__link:hover {
+  text-decoration: underline;
+}
+
+.offers-faq-wrap {
+  max-width: 54rem;
+  margin: var(--space-6) auto 0;
+}
+
+.offers-cta-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-sage);
+  border-radius: var(--radius-xl);
+}
+
+.offers-cta-bar__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.offers-cta-bar__text {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.offers-cta-bar__actions {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (min-width: 48rem) {
+  .promo-feature {
+    grid-template-columns: 0.75fr 1.25fr;
+    padding: var(--space-8);
+  }
+
+  .redeem-grid,
+  .rebates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .offers-cta-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 64rem) {
+  .redeem-grid,
+  .rebates-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,27 @@
+# AI agent and editor configuration
+.agent/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Reference materials, mockups, and archives
+old_website/
+stitch_website_ui_redesign/
+stitch_website_ui_redesign.zip
+/images/
+*.zip
+*.tar.gz
+*.rar
+
+# OS generated files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

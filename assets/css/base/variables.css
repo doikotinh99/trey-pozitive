@@ -1,0 +1,106 @@
+/* Design Tokens: Pozitive Heating & Cooling — Stitch Unified Design System */
+
+:root {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1rem, 0.96rem + 0.25vw, 1.125rem);
+  --text-xl: clamp(1.1875rem, 1.08rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+  --text-3xl: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+
+  /* Brand Accent Tokens */
+  --color-brand-purple: #5b21b6;
+  --color-brand-purple-soft: #ebddff;
+  --color-on-brand-purple-soft: #250059;
+  --color-brand-orange: #c2571a;
+  --color-brand-orange-hover: #a94a15;
+  --color-brand-orange-soft: #ffede6;
+  --color-on-brand-orange-soft: #571f00;
+  --color-brand-lime: #8fd136;
+  --color-on-brand-lime: #102000;
+  --color-brand-lime-soft: #ecf3e7;
+  --color-on-brand-lime-soft: #1f3700;
+
+  /* Deep Violet Dark Anchors */
+  --color-deep-violet: #23123a;
+  --color-deep-violet-elevated: #392851;
+  --color-plum-950: #1c192c;
+  --color-plum-900: #23123a;
+  --color-plum-800: #392851;
+  --color-plum-700: #4c1d95;
+
+  /* Backward-Compatible Brand Scale Mapped to Stitch Palette */
+  --color-violet-700: #5b21b6;
+  --color-violet-600: #5b21b6;
+  --color-violet-500: #7c3aed;
+  --color-violet-400: #c9c3dd;
+  --color-violet-100: #ebddff;
+
+  --color-lime-700: #1f3700;
+  --color-lime-600: #3f6212;
+  --color-lime-500: #65a30d;
+  --color-lime-400: #8fd136;
+  --color-lime-100: #ecf3e7;
+
+  --color-flame-700: #a94a15;
+  --color-flame-600: #c2571a;
+  --color-flame-400: #8fd136;
+  --color-flame-100: #ffede6;
+
+  --color-ice-700: #0369a1;
+  --color-ice-600: #0284c7;
+  --color-ice-400: #38bdf8;
+  --color-ice-100: #eef6ff;
+
+  /* Light Tonal Surface Bands */
+  --color-bg: #ffffff;
+  --color-canvas: #f7f5fb;
+  --color-tint-lavender: #f7f5fb;
+  --color-tint-sage: #edf4e8;
+  --color-surface: #ffffff;
+  --color-border: #e6dffa;
+  --color-border-strong: #c9c3dd;
+  --color-border-cool: #e6dffa;
+
+  /* Typography Colors */
+  --color-text: #1c192c;
+  --color-text-muted: #484459;
+  --color-text-subtle: #484459;
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-muted: #c9c3dd;
+
+  --color-success: #1f3700;
+  --color-error: #b91c1c;
+  --color-focus: #5b21b6;
+
+  /* Spacing & Layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4.5rem;
+
+  --container-max: 77.5rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Restrained Tonal Elevation */
+  --shadow-sm: 0 1px 2px rgba(28, 25, 44, 0.05);
+  --shadow-md: 0 8px 24px rgba(35, 18, 58, 0.08);
+  --shadow-flame: 0 2px 8px rgba(194, 87, 26, 0.2);
+  --shadow-violet: 0 2px 8px rgba(91, 33, 182, 0.18);
+  --transition-fast: 120ms ease-out;
+  --transition-panel: 200ms cubic-bezier(0.2, 0, 0, 1);
+}

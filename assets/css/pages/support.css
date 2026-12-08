@@ -1,0 +1,106 @@
+/* Stitch Support Page: Troubleshooting Split, 6 Guides & Knowledge Panel */
+
+.support-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: var(--space-8);
+}
+
+.guides-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.guide-article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  transition: border-color var(--transition-fast);
+}
+
+.guide-article:hover {
+  border-color: var(--color-brand-purple);
+}
+
+.guide-article__title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.guide-article__title .icon {
+  color: var(--color-brand-purple);
+}
+
+.guide-article p {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.knowledge-banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  background-color: var(--color-deep-violet-elevated);
+  border-radius: var(--radius-xl);
+}
+
+.knowledge-points {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+}
+
+.knowledge-point {
+  padding: var(--space-4);
+  background-color: var(--color-deep-violet);
+  border-radius: var(--radius-lg);
+}
+
+.knowledge-point__title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-brand-lime);
+}
+
+.knowledge-point__text {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-text-inverse-muted);
+}
+
+@media (min-width: 48rem) {
+  .guides-grid,
+  .knowledge-points {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .support-grid {
+    grid-template-columns: 1.2fr 0.9fr;
+  }
+
+  .guides-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .knowledge-banner {
+    grid-template-columns: 0.9fr 1.1fr;
+    padding: var(--space-8);
+  }
+}

@@ -1,0 +1,113 @@
+/* Typography Scale, Eyebrow Pills, and Tonal Section Headings */
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.9rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-brand-purple);
+  background-color: var(--color-brand-purple-soft);
+  border-radius: var(--radius-full);
+}
+
+.eyebrow-pill--dark {
+  color: var(--color-brand-lime);
+  background-color: var(--color-deep-violet-elevated);
+}
+
+.eyebrow-pill--lime {
+  color: var(--color-on-brand-lime-soft);
+  background-color: var(--color-brand-lime-soft);
+}
+
+.eyebrow-pill--flame {
+  color: var(--color-on-brand-orange-soft);
+  background-color: var(--color-brand-orange-soft);
+}
+
+.eyebrow-label {
+  display: inline-block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-brand-purple);
+}
+
+.eyebrow-label--lime {
+  color: var(--color-brand-lime);
+}
+
+.eyebrow-label--muted {
+  color: var(--color-text-muted);
+}
+
+.section-heading {
+  margin-top: var(--space-2);
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.section-heading--inverse {
+  color: var(--color-text-inverse);
+}
+
+.section-lead {
+  max-width: 44rem;
+  margin-top: var(--space-3);
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.section-lead--inverse {
+  color: var(--color-text-inverse-muted);
+}
+
+.section-header--center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.section-header--split {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.mono-value {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  width: 0;
+  height: 3px;
+  background-color: var(--color-brand-purple);
+}
+
+@media (min-width: 48rem) {
+  .section-header--split {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}

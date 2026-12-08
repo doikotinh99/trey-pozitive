@@ -1,0 +1,234 @@
+/* Stitch Info Pages: Contact Dispatch, HVAC Glossary, Privacy Policy & Site Map */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  overflow-wrap: anywhere;
+}
+
+.info-panel p {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.info-panel a {
+  font-weight: 700;
+  color: var(--color-brand-purple);
+}
+
+.info-panel--dark {
+  border-color: var(--color-deep-violet);
+  color: var(--color-text-inverse);
+  background-color: var(--color-deep-violet);
+}
+
+.info-panel--dark p {
+  color: var(--color-text-inverse-muted);
+}
+
+.info-panel--dark a {
+  color: var(--color-brand-lime);
+}
+
+.channel-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.channel-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-md);
+}
+
+.channel-card__icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--color-brand-purple);
+  background-color: var(--color-brand-purple-soft);
+  border-radius: var(--radius-md);
+}
+
+.channel-card__title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+  list-style: disc;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.direct-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-2);
+}
+
+.glossary-search {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-xl);
+}
+
+.glossary-search__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.glossary-search__label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-brand-purple);
+}
+
+.glossary-search__input {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.85rem;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--color-border-strong);
+  font-size: var(--text-sm);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-full);
+}
+
+.glossary-search__count {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.glossary-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.glossary-item {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+}
+
+.glossary-item[hidden] {
+  display: none;
+}
+
+.glossary-item__term {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.glossary-item p {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.prose-stack {
+  max-width: 56rem;
+}
+
+.sitemap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.sitemap-card {
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+}
+
+.sitemap-card__title {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.sitemap-card__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sitemap-card__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--color-brand-purple);
+  transition: color var(--transition-fast);
+}
+
+.sitemap-card__link:hover {
+  color: var(--color-brand-orange);
+  text-decoration: underline;
+}
+
+@media (min-width: 48rem) {
+  .info-panel {
+    padding: var(--space-6);
+  }
+
+  .info-grid,
+  .glossary-list,
+  .sitemap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .sitemap-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

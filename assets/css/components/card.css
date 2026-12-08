@@ -1,0 +1,115 @@
+/* Stitch Tonal Cards With Hairline Lavender Borders */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-fast);
+}
+
+.card:hover {
+  border-color: var(--color-brand-purple);
+}
+
+.card--flame-top,
+.card--ice-top,
+.card--lime-top,
+.card--violet-top {
+  border-top: 1px solid var(--color-border);
+}
+
+.card__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-tint-lavender);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card__icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-md);
+}
+
+.card__icon-box--flame {
+  color: var(--color-brand-orange);
+  background-color: var(--color-brand-orange-soft);
+}
+
+.card__icon-box--ice {
+  color: var(--color-ice-700);
+  background-color: var(--color-ice-100);
+}
+
+.card__icon-box--lime {
+  color: var(--color-on-brand-lime-soft);
+  background-color: var(--color-brand-lime-soft);
+}
+
+.card__icon-box--violet {
+  color: var(--color-brand-purple);
+  background-color: var(--color-brand-purple-soft);
+}
+
+.card__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+
+.card__body {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.card__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.card__bullet-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.card__bullet-item .icon {
+  color: var(--color-brand-purple);
+}
+
+.card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: auto;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-brand-purple);
+}
+
+.card__link:hover {
+  text-decoration: underline;
+}

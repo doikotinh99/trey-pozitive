@@ -1,0 +1,225 @@
+/* Home Sections: 4-Tab Comfort Explorer, Sage Coverage Matrix, HQ Card & Split FAQ */
+
+.explorer-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.explorer-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-xl);
+}
+
+.explorer-panel__media {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.explorer-panel__img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.explorer-panel__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.explorer-panel__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--color-text);
+}
+
+.explorer-panel__text {
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.explorer-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.coverage-matrix {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+  gap: var(--space-8);
+}
+
+.hq-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-4);
+  height: 100%;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+}
+
+.hq-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text);
+}
+
+.hq-card__row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.hq-card__row .icon {
+  margin-top: 0.1rem;
+  color: var(--color-brand-purple);
+}
+
+.hq-card__row--phone .icon {
+  color: var(--color-brand-orange);
+}
+
+.hq-card__phone {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  color: var(--color-brand-purple);
+}
+
+.hq-card__phone:hover {
+  text-decoration: underline;
+}
+
+.hq-card__payments {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.hq-card__payments-text {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.city-matrix {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.city-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.city-card__name {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.city-card__zip {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.faq-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: var(--space-8);
+}
+
+.faq-intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.faq-help-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-xl);
+}
+
+.faq-help-card__text {
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
+
+.faq-help-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+@media (min-width: 24rem) {
+  .city-matrix {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 48rem) {
+  .explorer-panel {
+    padding: var(--space-6);
+  }
+
+  .city-matrix {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .explorer-head {
+    flex-direction: row;
+    align-items: flex-end;
+    margin-bottom: var(--space-8);
+  }
+
+  .explorer-panel {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+    padding: var(--space-8);
+  }
+
+  .coverage-matrix {
+    grid-template-columns: 5fr 7fr;
+  }
+
+  .faq-split {
+    grid-template-columns: 4fr 8fr;
+  }
+}

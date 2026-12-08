@@ -1,0 +1,97 @@
+/* Stitch Pill Tab Controls & Panels */
+
+.tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  width: 100%;
+  padding: 0.35rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-tint-lavender);
+  border-radius: var(--radius-lg);
+}
+
+.tabs-bar--surface {
+  background-color: var(--color-surface);
+}
+
+.tabs-bar__btn {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  background-color: transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.tabs-bar__btn:hover {
+  color: var(--color-text);
+}
+
+.tabs-bar__btn--active {
+  color: var(--color-text-inverse);
+  background-color: var(--color-brand-purple);
+}
+
+.tabs-bar__btn--active:hover {
+  color: var(--color-text-inverse);
+}
+
+.tabs-bar--violet .tabs-bar__btn--active {
+  background-color: var(--color-deep-violet);
+}
+
+.tabs-bar--dark {
+  border: 0;
+  padding: 0;
+  gap: var(--space-2);
+  background-color: transparent;
+}
+
+.tabs-bar--dark .tabs-bar__btn {
+  color: var(--color-text-inverse);
+  background-color: var(--color-deep-violet-elevated);
+}
+
+.tabs-bar--dark .tabs-bar__btn:hover {
+  background-color: var(--color-brand-purple);
+}
+
+.tabs-bar--dark .tabs-bar__btn--active {
+  color: var(--color-on-brand-lime);
+  background-color: var(--color-brand-lime);
+}
+
+.tabs-bar--dark .tabs-bar__btn--active:hover {
+  color: var(--color-on-brand-lime);
+  background-color: var(--color-brand-lime);
+}
+
+.tab-panel[hidden] {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  .tabs-bar {
+    display: inline-flex;
+    width: auto;
+    border-radius: var(--radius-full);
+  }
+
+  .tabs-bar__btn {
+    flex: 0 0 auto;
+    min-height: 2.5rem;
+    padding: 0.45rem 1.15rem;
+    border-radius: var(--radius-full);
+  }
+}

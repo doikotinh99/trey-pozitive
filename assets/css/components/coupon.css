@@ -1,0 +1,178 @@
+/* Stitch Perforated Horizontal Ticket Vouchers for Special Offers */
+
+.coupon-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.coupon-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+}
+
+.coupon-card__stub {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  color: var(--color-text-inverse);
+  background-color: var(--color-deep-violet);
+  border-bottom: 2px dashed var(--color-deep-violet-elevated);
+}
+
+.coupon-card--eco .coupon-card__stub {
+  background-color: var(--color-brand-purple);
+  border-bottom-color: rgba(255, 255, 255, 0.35);
+}
+
+.coupon-card__badge {
+  padding: 0.22rem 0.7rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-on-brand-lime);
+  background-color: var(--color-brand-lime);
+  border-radius: var(--radius-full);
+}
+
+.coupon-card__discount {
+  font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-inverse);
+}
+
+.coupon-card__code {
+  display: inline-flex;
+  padding: 0.25rem 0.7rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-inverse);
+  background-color: var(--color-deep-violet-elevated);
+  border-radius: var(--radius-sm);
+}
+
+.coupon-card--eco .coupon-card__code {
+  background-color: rgba(35, 18, 58, 0.45);
+}
+
+.coupon-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+.coupon-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.coupon-card__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.coupon-card__phone {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  color: var(--color-brand-purple);
+  white-space: nowrap;
+}
+
+.coupon-card__desc {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.coupon-card__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.coupon-card__terms {
+  color: var(--color-text-muted);
+}
+
+.coupon-card__expires {
+  font-weight: 700;
+  color: var(--color-brand-orange);
+}
+
+.coupon-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (min-width: 48rem) {
+  .coupon-card {
+    grid-template-columns: 13.5rem 1fr;
+  }
+
+  .coupon-card__stub,
+  .coupon-card__body {
+    padding: var(--space-6);
+  }
+
+  .coupon-card__stub {
+    border-right: 2px dashed rgba(255, 255, 255, 0.3);
+    border-bottom: 0;
+  }
+}
+
+@media (min-width: 64rem) {
+  .coupon-card {
+    grid-template-columns: 15rem 1fr;
+  }
+}
+
+@media print {
+  .site-header,
+  .masthead,
+  .site-footer,
+  .back-to-top,
+  .floating-call,
+  .coupon-card__actions,
+  .redeem-section,
+  .rebates-section,
+  .offers-cta-section,
+  .promo-feature-section {
+    display: none;
+  }
+
+  .coupon-card:not(.coupon-card--print-target) {
+    display: none;
+  }
+
+  .coupon-card--print-target {
+    display: grid;
+    max-width: 42rem;
+    margin: 0 auto;
+  }
+}
