@@ -1,29 +1,36 @@
 "use strict";
 
-import { API_ENDPOINTS } from "./config.js?v=4.0.0";
-import { createEl } from "./dom.js?v=4.0.0";
-import { readStorage, writeStorage } from "./utils.js?v=4.0.0";
+import { API_ENDPOINTS } from "./config.js?v=4.1.0";
+import { createEl } from "./dom.js?v=4.1.0";
+import { readStorage, writeStorage } from "./utils.js?v=4.1.0";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const ROLE_KEY = "hvac_user_role";
 let cachedProducts = null;
 
 /**
- * Loads the shared BE HVAC_PRODUCTS array via fetch with caching.
+ * Loads the shared BE HVAC_PRODUCTS array via fetch with caching and route-safe fallback.
  * @returns {Promise<Array<Object>>}
  */
 export async function loadProducts() {
   if (cachedProducts) return cachedProducts;
-  try {
-    const res = await fetch(API_ENDPOINTS.productsCatalog.url);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    cachedProducts = Array.isArray(data) ? data : [];
-    return cachedProducts;
-  } catch (err) {
-    console.error("Failed to load HVAC products catalog:", err);
-    return [];
+  const fallbackUrl = new URL("../../data/products.json", import.meta.url).href;
+  const urls = API_ENDPOINTS.productsCatalog.url === fallbackUrl
+    ? [API_ENDPOINTS.productsCatalog.url]
+    : [API_ENDPOINTS.productsCatalog.url, fallbackUrl];
+
+  for (const url of urls) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      const data = await res.json();
+      if (Array.isArray(data) && data.length > 0) {
+        cachedProducts = data;
+        return cachedProducts;
+      }
+    } catch { /* try next candidate URL */ }
   }
+  return [];
 }
 
 /**

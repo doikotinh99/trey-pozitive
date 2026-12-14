@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js?v=4.0.0";
-import { delegate } from "../core/events.js?v=4.0.0";
+import { qs, qsa } from "../core/dom.js?v=4.1.0";
+import { delegate } from "../core/events.js?v=4.1.0";
 
 /**
  * Copies a promo code string to the clipboard with a safe fallback.
@@ -14,10 +14,20 @@ async function copyText(code) {
       await navigator.clipboard.writeText(code);
       return true;
     }
+  } catch { /* fallback below */ }
+  try {
+    const area = document.createElement("textarea");
+    area.value = code;
+    area.setAttribute("readonly", "");
+    area.className = "sr-only";
+    document.body.append(area);
+    area.select();
+    const ok = document.execCommand("copy");
+    area.remove();
+    return Boolean(ok);
   } catch {
     return false;
   }
-  return false;
 }
 
 /**

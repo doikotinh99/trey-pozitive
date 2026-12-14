@@ -163,11 +163,9 @@
   color: var(--color-text-muted);
 }
 
-.pdp-bars-box {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
+.pdp-reviews-summary[hidden],
+.pdp-bars-box[hidden] { display: none; }
+.pdp-bars-box { display: flex; flex-direction: column; gap: var(--space-2); }
 
 .rev-bar-row {
   display: grid;

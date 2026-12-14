@@ -1,11 +1,11 @@
 "use strict";
 
-import { qs, qsa, setText } from "../core/dom.js?v=4.0.0";
-import { on, delegate } from "../core/events.js?v=4.0.0";
-import { getQueryParam } from "../core/utils.js?v=4.0.0";
-import { getRoleMode, setRoleMode, loadProducts, matchesCriteria, showToast } from "../core/products-store.js?v=4.0.0";
-import { renderCatalogCards, renderPagination } from "./catalog-cards.js?v=4.0.0";
-import { populateBrandSelect, renderActiveChips, renderCategoryDock, sortProducts, syncCategoryQuery, syncRoleUi } from "./catalog-helpers.js?v=4.0.0";
+import { qs, qsa, setText } from "../core/dom.js?v=4.1.0";
+import { on, delegate } from "../core/events.js?v=4.1.0";
+import { getQueryParam } from "../core/utils.js?v=4.1.0";
+import { getRoleMode, setRoleMode, loadProducts, matchesCriteria, showToast } from "../core/products-store.js?v=4.1.0";
+import { renderCatalogCards, renderPagination } from "./catalog-cards.js?v=4.1.0";
+import { populateBrandSelect, renderActiveChips, renderCategoryDock, renderStatusPanel, sortProducts, syncCategoryQuery, syncRoleUi } from "./catalog-helpers.js?v=4.1.0";
 
 const ITEMS_PER_PAGE = 6;
 const FACET_KEYS = ["stage", "airflow", "afue", "width", "btu", "brand"];
@@ -67,15 +67,16 @@ export async function initCatalogPage() {
     renderCategoryDock(qs('[data-js="cat-dock"]', root), products, state.category);
     renderActiveChips(qs('[data-js="active-chips"]', root), state);
 
-    const errorEl = qs('[data-js="catalog-error"]', root);
-    const emptyEl = qs('[data-js="catalog-empty"]', root);
+    const statusEl = qs('[data-js="catalog-status"]', root);
+    const gridEl = qs('[data-js="catalog-grid"]', root);
+    const pagEl = qs('[data-js="catalog-pagination"]', root);
     if (products.length === 0) {
-      setText(qs('[data-js="catalog-count"]', root), "Catalog unavailable");
-      if (errorEl) errorEl.hidden = false;
-      if (emptyEl) emptyEl.hidden = true;
+      setText(qs('[data-js="catalog-count"]', root), "Catalog temporarily unavailable");
+      if (gridEl) gridEl.textContent = "";
+      if (pagEl) pagEl.textContent = "";
+      renderStatusPanel(statusEl, "error");
       return;
     }
-    if (errorEl) errorEl.hidden = true;
 
     const sorted = sortProducts(getFiltered(), state.sort);
     const total = sorted.length;
@@ -88,10 +89,9 @@ export async function initCatalogPage() {
       qs('[data-js="catalog-count"]', root),
       total === 0 ? "0 systems matched" : `Showing ${start + 1}-${Math.min(start + ITEMS_PER_PAGE, total)} of ${total} systems`
     );
-    if (emptyEl) emptyEl.hidden = total > 0;
-
-    renderCatalogCards(qs('[data-js="catalog-grid"]', root), slice, state.role, state.view);
-    renderPagination(qs('[data-js="catalog-pagination"]', root), state.page, totalPages);
+    renderStatusPanel(statusEl, total === 0 ? "empty" : "");
+    renderCatalogCards(gridEl, slice, state.role, state.view);
+    renderPagination(pagEl, state.page, totalPages);
 
     const activeFacets = FACET_KEYS.filter((k) => state[k] !== "all").length;
     const badge = qs('[data-js="refine-badge"]', root);

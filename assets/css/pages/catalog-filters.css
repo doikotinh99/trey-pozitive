@@ -29,6 +29,10 @@
   border-radius: var(--radius-full);
 }
 
+.showroom-refine-btn__badge[hidden] {
+  display: none;
+}
+
 .filter-sheet-backdrop {
   position: fixed;
   inset: 0;
@@ -56,11 +60,15 @@
   border-top: 2px solid var(--color-border);
   border-radius: var(--radius-xl) var(--radius-xl) 0 0;
   box-shadow: var(--shadow-lg);
+  visibility: hidden;
+  pointer-events: none;
   transform: translateY(105%);
-  transition: transform var(--transition-panel);
+  transition: transform var(--transition-panel), visibility var(--transition-panel);
 }
 
 .catalog-sidebar--open {
+  visibility: visible;
+  pointer-events: auto;
   transform: translateY(0);
 }
 
@@ -214,6 +222,8 @@
     border: 2px solid var(--color-border);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-sm);
+    visibility: visible;
+    pointer-events: auto;
     transform: none;
   }
 }

@@ -14,11 +14,11 @@
   <meta property="og:url" content="https://www.pozitivehvac.com/pages/products.html">
   <meta property="og:image" content="../assets/images/product-ac.webp">
 
-  <link rel="stylesheet" href="../assets/css/main.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/components/catalog-emp.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/catalog-layout.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/catalog-filters.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/catalog-cards.css?v=4.0.0">
+  <link rel="stylesheet" href="../assets/css/main.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/components/catalog-emp.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/catalog-layout.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/catalog-filters.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/catalog-cards.css?v=4.1.0">
 
   <script type="application/ld+json">
   {
@@ -292,7 +292,7 @@
           <div>
             <div class="showroom-toolbar">
               <div class="showroom-toolbar__left">
-                <span class="showroom-count" data-js="catalog-count" aria-live="polite">Loading catalog...</span>
+                <span class="showroom-count" data-js="catalog-count" aria-live="polite">Loading equipment catalog...</span>
                 <button type="button" class="showroom-refine-btn" data-js="open-sheet">
                   <svg class="icon" width="14" height="14" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-filter"></use></svg>
                   <span>Categories &amp; Specs</span>
@@ -327,24 +327,7 @@
 
             <!-- BE: render shared HVAC_PRODUCTS catalog cards here -->
             <div class="showroom-grid showroom-grid--cards" data-js="catalog-grid"></div>
-            <div class="catalog-empty" data-js="catalog-empty" hidden>
-              <img class="catalog-empty__img" src="../assets/images/product-thermostat.webp" alt="Digital smart thermostat" width="600" height="600" loading="lazy">
-              <h2 class="section-heading">No matching systems found</h2>
-              <p class="section-lead">Try removing a keyword or broadening your BTU, cabinet width, or brand filter to explore available Shorewood equipment.</p>
-              <div class="catalog-empty__actions">
-                <button type="button" class="btn btn--purple" data-js="filters-reset">Reset All Filters</button>
-                <a class="btn btn--primary" href="tel:+18159095272">Call for Sizing Help</a>
-              </div>
-            </div>
-            <div class="catalog-empty" data-js="catalog-error" hidden>
-              <img class="catalog-empty__img" src="../assets/images/product-thermostat.webp" alt="Digital smart thermostat" width="600" height="600" loading="lazy">
-              <h2 class="section-heading">Catalog temporarily unavailable</h2>
-              <p class="section-lead">Open this page through Live Server or call our Shorewood office directly at (815) 909-5272 for Amana, Aprilaire, and OEM parts availability.</p>
-              <div class="catalog-empty__actions">
-                <a class="btn btn--primary" href="tel:+18159095272">Call (815) 909-5272</a>
-                <a class="btn btn--secondary" href="./services.html">View All 8 Services</a>
-              </div>
-            </div>
+            <div data-js="catalog-status" aria-live="polite"></div>
             <nav class="catalog-pagination" aria-label="Catalog pagination" data-js="catalog-pagination"></nav>
           </div>
         </div>
@@ -476,6 +459,6 @@
     <span class="floating-call__meta"><span class="floating-call__label">24/7 Dispatch</span><span class="floating-call__number">(815) 909-5272</span></span>
   </a>
 
-  <script type="module" src="../assets/js/main.js?v=4.0.0"></script>
+  <script type="module" src="../assets/js/main.js?v=4.1.0"></script>
 </body>
 </html>

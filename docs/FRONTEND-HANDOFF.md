@@ -4,7 +4,7 @@ Static pure HTML5 / CSS3 / ES6+ frontend package for **Pozitive Heating & Coolin
 
 This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V4 "POSITIVELY DIFFERENT"** complete redesign specification (`pozitive_complete_redesign_spec_v4.md`) across all 12 pages:
 - **Brand-Led Palette (`--pozitive-*` Logo-Derived Tokens, WCAG AA+ Verified):** Pozitive Purple (`#842DC0`), Deep Purple (`#4F147F`), Soft Lilac (`#F2E8FA`), Electric Lime (`#A6E51B` paired with Charcoal ink `#292333`), Leaf Green (`#58B92B` / `#1F5C11`), Pale Lime (`#F2F9DE`), Flame Orange (`#FF9700` paired with Charcoal ink `#292333`), Snow White (`#FFFFFF`), Soft Neutral (`#FAF8F4`), Charcoal Ink (`#292333`), and Muted Text (`#5A5366`).
-- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=4.0.0`.
+- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=4.1.0`.
 - **Global Chrome:** Deep-Purple slim announcement bar + crisp white sticky header with supplied Pozitive logo, purple active underline, Flame-Orange 24/7 phone CTA, and accessible submenus + bold Deep-Purple user-intent footer with sweeping lime/orange ribbon motif + compact 2-action mobile contact bar (`Call 24/7`, `Contact`).
 - **Home (`index.html` — 10-Section V4 Narrative):**
   1. Deep-to-Pozitive Purple Brand-Impact Hero (*"Comfort has a new attitude."*) with orbital ribbons, organic masked technician photo, supplied Pozitive logo seal, and flame/snowflake/leaf emblem

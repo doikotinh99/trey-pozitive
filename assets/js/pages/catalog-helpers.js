@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa, setText, createEl } from "../core/dom.js?v=4.0.0";
-import { createIcon, matchesCriteria } from "../core/products-store.js?v=4.0.0";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=4.1.0";
+import { createIcon, matchesCriteria } from "../core/products-store.js?v=4.1.0";
 
 const DOCK_CATS = [
   ["all", "All Equipment", "icon-grid"],
@@ -135,6 +135,37 @@ export function syncRoleUi(root, role) {
     btn.classList.toggle("role-pill__btn--active", active);
     btn.setAttribute("aria-pressed", String(active));
   }
+}
+
+export function renderStatusPanel(container, kind) {
+  if (!container) return;
+  container.textContent = "";
+  if (!kind) return;
+  const box = createEl("div", { className: "catalog-empty" });
+  const isErr = kind === "error";
+  box.append(
+    createEl("h2", { className: "section-heading", text: isErr ? "Catalog temporarily unavailable" : "No matching systems found" }),
+    createEl("p", {
+      className: "section-lead",
+      text: isErr
+        ? "Our online equipment catalog could not be loaded right now. Call our Shorewood team directly at (815) 909-5272 for Amana, Aprilaire, Respicaire, and OEM parts availability."
+        : "Try removing a keyword or broadening your BTU, cabinet width, or brand filter to explore available Shorewood equipment."
+    })
+  );
+  const actions = createEl("div", { className: "catalog-empty__actions" });
+  if (isErr) {
+    actions.append(
+      createEl("a", { className: "btn btn--primary", text: "Call (815) 909-5272", attrs: { href: "tel:+18159095272" } }),
+      createEl("a", { className: "btn btn--secondary", text: "View All 8 Services", attrs: { href: "./services.html" } })
+    );
+  } else {
+    actions.append(
+      createEl("button", { className: "btn btn--purple", text: "Reset All Filters", attrs: { type: "button", "data-js": "filters-reset" } }),
+      createEl("a", { className: "btn btn--primary", text: "Call for Sizing Help", attrs: { href: "tel:+18159095272" } })
+    );
+  }
+  box.append(actions);
+  container.append(box);
 }
 
 /**

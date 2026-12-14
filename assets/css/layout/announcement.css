@@ -40,6 +40,8 @@
   align-items: center;
   flex-shrink: 0;
   gap: 0.35rem;
+  min-height: 2.4rem;
+  padding-block: 0.3rem;
   font-weight: 900;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;

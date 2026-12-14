@@ -46,6 +46,8 @@
   font-weight: 700;
 }
 
+.pdp-rating-row[hidden] { display: none; }
+
 .pdp-rating-row a {
   color: var(--color-cyan-strong);
 }

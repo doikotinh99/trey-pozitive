@@ -1,6 +1,6 @@
 "use strict";
 
-import { createEl } from "../core/dom.js?v=4.0.0";
+import { createEl } from "../core/dom.js?v=4.1.0";
 import {
   createIcon,
   getFallbackImage,
@@ -8,8 +8,8 @@ import {
   getProductSector,
   getProductStage,
   getProductWidth
-} from "../core/products-store.js?v=4.0.0";
-import { buildAltBanner, buildEmployeePanel } from "../components/catalog-emp.js?v=4.0.0";
+} from "../core/products-store.js?v=4.1.0";
+import { buildAltBanner, buildEmployeePanel } from "../components/catalog-emp.js?v=4.1.0";
 
 /**
  * Renders Stitch 2-Column Equipment Showroom cards (default) or horizontal spec rows.
@@ -47,15 +47,18 @@ export function renderCatalogCards(container, items, roleMode, viewMode) {
     const metaRow = createEl("div", { className: "showroom-card__meta-row" });
     metaRow.append(createEl("span", { className: "showroom-card__kicker", text: `${p.brand} \u2022 ${getProductSector(p)}` }));
 
-    const rating = createEl("span", { className: "showroom-card__rating" });
-    const starWrap = createEl("span", { className: "showroom-card__rating-star" });
-    starWrap.append(createIcon("icon-star", 14));
-    rating.append(
-      starWrap,
-      createEl("span", { text: Number(p.avgRating || 5).toFixed(1) }),
-      createEl("span", { className: "showroom-card__rating-count", text: `(${p.reviewCount || 0})` })
-    );
-    metaRow.append(rating);
+    const revCount = Number(p.reviewCount) || (Array.isArray(p.reviews) ? p.reviews.length : 0);
+    if (revCount > 0 && Number(p.avgRating) > 0) {
+      const rating = createEl("span", { className: "showroom-card__rating" });
+      const starWrap = createEl("span", { className: "showroom-card__rating-star" });
+      starWrap.append(createIcon("icon-star", 14));
+      rating.append(
+        starWrap,
+        createEl("span", { text: Number(p.avgRating).toFixed(1) }),
+        createEl("span", { className: "showroom-card__rating-count", text: `(${revCount})` })
+      );
+      metaRow.append(rating);
+    }
 
     const title = createEl("h3", { className: "showroom-card__title" });
     title.append(createEl("a", { className: "showroom-card__title-link", text: p.name, attrs: { href } }));

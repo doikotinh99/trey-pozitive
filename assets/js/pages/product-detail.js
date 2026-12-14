@@ -1,8 +1,8 @@
 "use strict";
 
-import { qs, qsa, setText } from "../core/dom.js?v=4.0.0";
-import { delegate } from "../core/events.js?v=4.0.0";
-import { getQueryParam } from "../core/utils.js?v=4.0.0";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=4.1.0";
+import { delegate } from "../core/events.js?v=4.1.0";
+import { getQueryParam } from "../core/utils.js?v=4.1.0";
 import {
   createStarRow,
   getFallbackImage,
@@ -10,8 +10,8 @@ import {
   loadProducts,
   setRoleMode,
   showToast
-} from "../core/products-store.js?v=4.0.0";
-import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=4.0.0";
+} from "../core/products-store.js?v=4.1.0";
+import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=4.1.0";
 
 function syncPdpRole(root, role) {
   for (const btn of qsa('[data-js="role-btn"]', root)) {
@@ -19,6 +19,23 @@ function syncPdpRole(root, role) {
     btn.classList.toggle("role-pill__btn--active", active);
     btn.setAttribute("aria-pressed", String(active));
   }
+}
+
+function showPdpStatus(root, title, message) {
+  const status = qs('[data-js="pdp-status"]', root);
+  if (!status) return;
+  status.hidden = false;
+  status.textContent = "";
+  status.append(
+    createEl("h1", { className: "section-heading", text: title }),
+    createEl("p", { className: "section-lead", text: message })
+  );
+  const actions = createEl("div", { className: "catalog-empty__actions" });
+  actions.append(
+    createEl("a", { className: "btn btn--purple", text: "Browse Equipment Showroom", attrs: { href: "./products.html" } }),
+    createEl("a", { className: "btn btn--primary", text: "Call (815) 909-5272", attrs: { href: "tel:+18159095272" } })
+  );
+  status.append(actions);
 }
 
 /**
@@ -30,12 +47,27 @@ export async function initProductDetailPage() {
   if (!root) return;
 
   const allProducts = await loadProducts();
-  if (allProducts.length === 0) return;
+  if (allProducts.length === 0) {
+    showPdpStatus(root, "Equipment details unavailable", "Our online equipment specifications could not be loaded right now. Call our Shorewood team at (815) 909-5272 for model availability and Manual J sizing.");
+    return;
+  }
 
   const reqId = getQueryParam("id", "") || getQueryParam("model", "");
-  const product = allProducts.find((p) => p.id === reqId)
-    || allProducts.find((p) => p.id === "9ff1077b-2ec5-48ab-81a8-d42a05c231b8")
-    || allProducts[0];
+  const product = reqId
+    ? allProducts.find((p) => p.id === reqId)
+    : (allProducts.find((p) => p.id === "9ff1077b-2ec5-48ab-81a8-d42a05c231b8") || allProducts[0]);
+
+  if (!product) {
+    showPdpStatus(root, "Equipment model not found", "The requested model ID is not in our current showroom catalog. Browse all available equipment or call (815) 909-5272 for help.");
+    return;
+  }
+
+  const status = qs('[data-js="pdp-status"]', root);
+  if (status) status.hidden = true;
+  for (const sel of ['[data-js="pdp-content"]', '[data-js="pdp-tabs-section"]', '[data-js="pdp-related-section"]']) {
+    const el = qs(sel, root);
+    if (el) el.hidden = false;
+  }
 
   let role = getRoleMode();
 
@@ -47,16 +79,22 @@ export async function initProductDetailPage() {
     setText(qs('[data-js="pdp-brand"]', root), product.brand || "OEM Certified");
     setText(qs('[data-js="pdp-eff-badge"]', root), product.efficiency || "High Efficiency");
     setText(qs('[data-js="pdp-title"]', root), product.name);
-    setText(qs('[data-js="pdp-tab-rev-label"]', root), `Verified Reviews (${(product.reviews || []).length})`);
+    const revs = Array.isArray(product.reviews) ? product.reviews : [];
+    const totalCount = Math.max(Number(product.reviewCount) || 0, revs.length);
+    setText(qs('[data-js="pdp-tab-rev-label"]', root), totalCount > 0 ? `Verified Reviews (${totalCount})` : "Customer Reviews");
     setText(qs('[data-js="pdp-bar-name"]'), product.name);
     setText(qs('[data-js="pdp-bar-meta"]'), `${product.brand} - ${product.efficiency || "Certified Install"}`);
 
-    const topStars = qs('[data-js="pdp-top-stars"]', root);
-    if (topStars) {
-      topStars.textContent = "";
-      topStars.append(createStarRow(product.avgRating));
+    const ratingRow = qs('[data-js="pdp-rating-row"]', root);
+    if (ratingRow) ratingRow.hidden = !(totalCount > 0 && Number(product.avgRating) > 0);
+    if (totalCount > 0 && Number(product.avgRating) > 0) {
+      const topStars = qs('[data-js="pdp-top-stars"]', root);
+      if (topStars) {
+        topStars.textContent = "";
+        topStars.append(createStarRow(product.avgRating));
+      }
+      setText(qs('[data-js="pdp-top-rating-text"]', root), `${Number(product.avgRating).toFixed(1)} (${totalCount} ${revs.length > 0 ? "verified reviews" : "ratings"})`);
     }
-    setText(qs('[data-js="pdp-top-rating-text"]', root), `${Number(product.avgRating || 5).toFixed(1)} (${product.reviewCount || 0} verified reviews)`);
 
     renderPdpMedia(root, product);
     renderPdpBuyBox(root, product, role);

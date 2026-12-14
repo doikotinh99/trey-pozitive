@@ -14,8 +14,8 @@
   <meta property="og:url" content="https://www.pozitivehvac.com/pages/support.html">
   <meta property="og:image" content="../assets/images/hero-hvac.webp">
 
-  <link rel="stylesheet" href="../assets/css/main.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/support.css?v=4.0.0">
+  <link rel="stylesheet" href="../assets/css/main.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/support.css?v=4.1.0">
 
   <script type="application/ld+json">
   {
@@ -181,24 +181,37 @@
       </div>
     </section>
 
-    <section class="section" aria-label="Emergency safety, troubleshooting and Ask the Expert">
-      <div class="container support-grid">
-        <div id="troubleshooting">
-          <span class="eyebrow-tag">Homeowner-Safe Checks</span>
-          <h2 class="section-heading">Troubleshooting Checklist</h2>
-          <p class="section-lead">Verify these safe homeowner items first. Never open electrical equipment, handle refrigerant, or work on gas systems.</p>
-
-          <div class="safety-banner" role="alert">
-            <svg class="icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-alert"></use></svg>
+    <section id="emergency-safety" class="safety-section" aria-labelledby="emergency-safety-heading">
+      <div class="container">
+        <div class="safety-banner" role="alert">
+          <div class="safety-banner__head">
+            <svg class="icon" width="26" height="26" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-alert"></use></svg>
             <div>
-              <h3 class="safety-banner__title">Natural Gas Odor or Carbon Monoxide Alarm</h3>
+              <span class="eyebrow-tag eyebrow-tag--flame">Emergency Safety &mdash; Separate from Homeowner Checks</span>
+              <h2 id="emergency-safety-heading" class="safety-banner__title">Smell Natural Gas or Hear a Carbon Monoxide Alarm?</h2>
               <p class="safety-banner__text">
-                Leave the home immediately. Do not troubleshoot gas or CO equipment indoors. Call 911 or Nicor Gas from
-                outside, then have a licensed Pozitive Heating &amp; Cooling technician perform a full heat exchanger
-                and venting inspection before restarting the furnace.
+                Never attempt indoor HVAC troubleshooting when natural gas odor or carbon monoxide is suspected. Follow
+                these emergency safety steps immediately:
               </p>
             </div>
           </div>
+
+          <ol class="safety-steps">
+            <li class="safety-step"><span class="safety-step__num">01</span><span><strong>Leave the home immediately.</strong> Get everyone, including pets, outside into fresh air right away.</span></li>
+            <li class="safety-step"><span class="safety-step__num">02</span><span><strong>Do not touch switches or equipment indoors.</strong> Never flip breakers, light matches, or inspect gas valves, burners, or furnace panels.</span></li>
+            <li class="safety-step"><span class="safety-step__num">03</span><span><strong>Call 911 or Nicor Gas from outside.</strong> Report suspected gas leaks or CO alarms from a safe distance outside the building.</span></li>
+            <li class="safety-step"><span class="safety-step__num">04</span><span><strong>Have a licensed technician inspect before restarting.</strong> Once cleared by emergency responders, call <a href="tel:+18159095272">(815) 909-5272</a> for a full heat exchanger and venting inspection.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Homeowner-safe troubleshooting and Ask the Expert">
+      <div class="container support-grid">
+        <div id="troubleshooting">
+          <span class="eyebrow-tag">Non-Emergency Homeowner-Safe Checks</span>
+          <h2 class="section-heading">Ordinary Troubleshooting Checklist</h2>
+          <p class="section-lead">Only perform these safe external checks when there is no gas odor, burning smell, or CO alarm. Never open electrical equipment, handle refrigerant, or service gas components.</p>
 
           <!-- BE: render troubleshooting items here -->
           <div class="accordion-list" data-js="accordion-list">
@@ -208,7 +221,7 @@
                 <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg>
               </button>
               <div id="ts-panel-1" class="accordion-item__panel">
-                <p>Confirm the thermostat is set to HEAT or COOL with fresh batteries, check your main electrical panel for a tripped HVAC breaker, and make sure the furnace service switch and blower door are closed securely. If the breaker trips again or the system still will not start, stop and call <a href="tel:+18159095272">(815) 909-5272</a>&mdash;do not open electrical panels or gas compartments.</p>
+                <p>Verify the thermostat is set to HEAT or COOL with fresh batteries, check your main electrical panel for a visibly tripped HVAC breaker (reset once only), and confirm the wall service switch is ON. If the breaker trips again or the system still will not start, stop immediately and call <a href="tel:+18159095272">(815) 909-5272</a>&mdash;never open electrical compartments or gas cabinets.</p>
               </div>
             </div>
 
@@ -218,7 +231,7 @@
                 <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg>
               </button>
               <div id="ts-panel-2" class="accordion-item__panel" hidden>
-                <p>Inspect and replace clogged air filters, ensure supply and return grilles are unobstructed, and check accessible seasonal balancing dampers. If airflow remains weak or rooms stay uneven after a clean filter change, stop and call <a href="tel:+18159095272">(815) 909-5272</a> to inspect blower performance and ductwork.</p>
+                <p>Turn the system OFF at the thermostat before replacing a visibly dirty disposable air filter, and make sure room supply vents and return grilles are unobstructed by furniture or rugs. If airflow stays weak or rooms remain uneven, stop and call <a href="tel:+18159095272">(815) 909-5272</a> for a licensed blower and ductwork check.</p>
               </div>
             </div>
 
@@ -228,7 +241,7 @@
                 <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg>
               </button>
               <div id="ts-panel-3" class="accordion-item__panel" hidden>
-                <p>Clear cottonwood fluff, leaves, and grass from the outdoor condenser fins. If ice appears on the copper suction line, switch the thermostat to OFF (leave fan ON) and call <a href="tel:+18159095272">(815) 909-5272</a> so our licensed crew can inspect airflow and refrigerant levels.</p>
+                <p>Switch the thermostat to OFF before gently removing leaves or yard debris from the outside of the outdoor condenser cabinet. Never chip ice off coils, open electrical access panels, or touch refrigerant fittings. If ice appears on the copper line or warm air continues blowing, keep cooling OFF and call <a href="tel:+18159095272">(815) 909-5272</a> for licensed diagnostics.</p>
               </div>
             </div>
           </div>
@@ -439,6 +452,6 @@
     <span class="floating-call__meta"><span class="floating-call__label">24/7 Dispatch</span><span class="floating-call__number">(815) 909-5272</span></span>
   </a>
 
-  <script type="module" src="../assets/js/main.js?v=4.0.0"></script>
+  <script type="module" src="../assets/js/main.js?v=4.1.0"></script>
 </body>
 </html>

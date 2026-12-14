@@ -14,13 +14,13 @@
   <meta property="og:url" content="https://www.pozitivehvac.com/pages/product-detail.html">
   <meta property="og:image" content="../assets/images/product-ac.webp">
 
-  <link rel="stylesheet" href="../assets/css/main.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/components/catalog-emp.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/catalog-layout.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/catalog-cards.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/product-detail.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/product-detail-buy.css?v=4.0.0">
-  <link rel="stylesheet" href="../assets/css/pages/product-detail-sections.css?v=4.0.0">
+  <link rel="stylesheet" href="../assets/css/main.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/components/catalog-emp.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/catalog-layout.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/catalog-cards.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/product-detail.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/product-detail-buy.css?v=4.1.0">
+  <link rel="stylesheet" href="../assets/css/pages/product-detail-sections.css?v=4.1.0">
 
   <script type="application/ld+json">
   {
@@ -175,12 +175,17 @@
 
     <section class="pdp-showcase-section" aria-labelledby="pdp-title">
       <div class="container">
+        <div class="catalog-empty" data-js="pdp-status" aria-live="polite">
+          <p class="section-lead">Loading equipment specifications...</p>
+        </div>
+
         <!-- BE: render product detail hero here -->
+        <div data-js="pdp-content" hidden>
         <div class="pdp-showcase">
           <div>
             <div class="pdp-gallery">
               <div class="pdp-gallery__stage" data-js="pdp-stage">
-                <span class="pdp-view-badge" data-js="pdp-view-status">View: Primary</span>
+                <span class="pdp-view-badge" data-js="pdp-view-status"></span>
                 <img class="pdp-gallery__img" src="../assets/images/product-ac.webp" alt="HVAC Equipment" width="600" height="450" fetchpriority="high" data-js="pdp-main-img">
               </div>
               <div class="pdp-gallery__thumbs" data-js="pdp-thumbs" role="group" aria-label="Equipment image gallery"></div>
@@ -190,13 +195,13 @@
 
           <div class="pdp-buy-col">
             <div class="pdp-badges">
-              <span class="pdp-pill pdp-pill--violet" data-js="pdp-brand">Brand</span>
-              <span class="pdp-pill pdp-pill--lime" data-js="pdp-eff-badge">High Efficiency</span>
+              <span class="pdp-pill pdp-pill--violet" data-js="pdp-brand"></span>
+              <span class="pdp-pill pdp-pill--lime" data-js="pdp-eff-badge"></span>
             </div>
-            <h1 id="pdp-title" class="pdp-title" data-js="pdp-title">Equipment Model</h1>
-            <div class="pdp-rating-row">
+            <h1 id="pdp-title" class="pdp-title" data-js="pdp-title">HVAC Equipment Dossier</h1>
+            <div class="pdp-rating-row" data-js="pdp-rating-row" hidden>
               <span data-js="pdp-top-stars"></span>
-              <a class="pdp-crumb__link" href="#pdp-acc-reviews" data-js="jump-reviews"><span data-js="pdp-top-rating-text">5.0 (0 verified reviews)</span></a>
+              <a class="pdp-crumb__link" href="#pdp-acc-reviews" data-js="jump-reviews"><span data-js="pdp-top-rating-text"></span></a>
             </div>
 
             <div class="pdp-variants" data-js="pdp-variants"></div>
@@ -208,7 +213,7 @@
             <div class="pdp-buy__actions">
               <a class="btn btn--primary btn--lg btn--full" href="tel:+18159095272">
                 <svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-phone"></use></svg>
-                <span class="tabular-nums">Call For Installed Quote: (815) 909-5272</span>
+                <span class="tabular-nums">Call For Quote: (815) 909-5272</span>
               </a>
               <div class="pdp-buy__subactions">
                 <a class="btn btn--paper btn--full" href="./financing.html">Financing Options</a>
@@ -229,15 +234,16 @@
         </div>
 
         <div class="pdp-kpi-band" aria-label="Key product highlights">
-          <div class="pdp-kpi"><span class="pdp-kpi__label">Performance</span><span class="pdp-kpi__value" data-js="ph-1">High Efficiency</span></div>
-          <div class="pdp-kpi"><span class="pdp-kpi__label">Climate Spec</span><span class="pdp-kpi__value" data-js="ph-2">Illinois Tested</span></div>
-          <div class="pdp-kpi"><span class="pdp-kpi__label">Warranty</span><span class="pdp-kpi__value" data-js="ph-3">Extended Coverage</span></div>
-          <div class="pdp-kpi"><span class="pdp-kpi__label">Installation</span><span class="pdp-kpi__value" data-js="ph-4">Shorewood Certified</span></div>
+          <div class="pdp-kpi"><span class="pdp-kpi__label">Performance</span><span class="pdp-kpi__value" data-js="ph-1"></span></div>
+          <div class="pdp-kpi"><span class="pdp-kpi__label">Climate Spec</span><span class="pdp-kpi__value" data-js="ph-2"></span></div>
+          <div class="pdp-kpi"><span class="pdp-kpi__label">Warranty</span><span class="pdp-kpi__value" data-js="ph-3"></span></div>
+          <div class="pdp-kpi"><span class="pdp-kpi__label">Installation</span><span class="pdp-kpi__value" data-js="ph-4"></span></div>
+        </div>
         </div>
       </div>
     </section>
 
-    <section id="pdp-workspace-tabs" class="pdp-tabs-wrap" aria-labelledby="dossier-accordion-heading">
+    <section id="pdp-workspace-tabs" class="pdp-tabs-wrap" aria-labelledby="dossier-accordion-heading" data-js="pdp-tabs-section" hidden>
       <div class="container">
         <div class="pdp-dossier-head">
           <span class="eyebrow-tag">Technical Equipment Dossier</span>
@@ -291,11 +297,11 @@
               <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="../assets/icons/sprite.svg#icon-chevron-down"></use></svg>
             </button>
             <div id="panel-reviews" class="accordion-item__panel pdp-accordion__panel" hidden>
-              <div class="pdp-reviews-summary">
+              <div class="pdp-reviews-summary" data-js="rev-summary" hidden>
                 <div class="pdp-score-box">
-                  <span class="pdp-score-box__num" data-js="rev-score">5.0</span>
+                  <span class="pdp-score-box__num" data-js="rev-score"></span>
                   <div data-js="rev-stars"></div>
-                  <span class="pdp-score-box__sub" data-js="rev-count">Based on 0 reviews</span>
+                  <span class="pdp-score-box__sub" data-js="rev-count"></span>
                 </div>
                 <div class="pdp-bars-box" data-js="rev-bars"></div>
               </div>
@@ -306,7 +312,7 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="related-heading">
+    <section class="section" aria-labelledby="related-heading" data-js="pdp-related-section" hidden>
       <div class="container">
         <span class="eyebrow-tag">Matched Systems</span>
         <h2 id="related-heading" class="section-heading">Related Equipment &amp; Essential Components</h2>
@@ -417,6 +423,6 @@
     <span class="floating-call__meta"><span class="floating-call__label">24/7 Dispatch</span><span class="floating-call__number">(815) 909-5272</span></span>
   </a>
 
-  <script type="module" src="../assets/js/main.js?v=4.0.0"></script>
+  <script type="module" src="../assets/js/main.js?v=4.1.0"></script>
 </body>
 </html>

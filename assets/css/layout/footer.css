@@ -109,6 +109,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
+  min-height: 2.75rem;
   font-size: var(--text-sm);
   font-weight: 700;
   text-decoration: none;

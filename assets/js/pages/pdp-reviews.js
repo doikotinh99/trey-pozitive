@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, setText, createEl } from "../core/dom.js?v=4.0.0";
-import { createIcon, createStarRow } from "../core/products-store.js?v=4.0.0";
+import { qs, setText, createEl } from "../core/dom.js?v=4.1.0";
+import { createIcon, createStarRow } from "../core/products-store.js?v=4.1.0";
 
 /**
  * Renders verified customer reviews, rating summary, and 5-star breakdown bars.
@@ -10,38 +10,51 @@ import { createIcon, createStarRow } from "../core/products-store.js?v=4.0.0";
  * @returns {void}
  */
 export function renderReviews(root, p) {
-  const revs = p.reviews || [];
-  setText(qs('[data-js="rev-score"]', root), Number(p.avgRating || 5).toFixed(1));
-  setText(qs('[data-js="rev-count"]', root), `Based on ${revs.length} verified reviews`);
-
-  const scoreStars = qs('[data-js="rev-stars"]', root);
-  if (scoreStars) {
-    scoreStars.textContent = "";
-    scoreStars.append(createStarRow(p.avgRating));
-  }
-
+  const revs = Array.isArray(p.reviews) ? p.reviews : [];
+  const totalCount = Math.max(Number(p.reviewCount) || 0, revs.length);
+  const summary = qs('[data-js="rev-summary"]', root);
   const bars = qs('[data-js="rev-bars"]', root);
-  if (bars) {
-    bars.textContent = "";
-    for (let s = 5; s >= 1; s -= 1) {
-      const count = revs.filter((r) => Math.round(r.rating) === s).length;
-      const row = createEl("div", { className: "rev-bar-row" });
-      const meter = createEl("progress", {
-        className: "rev-bar-meter",
-        attrs: { max: String(Math.max(1, revs.length)), value: String(count) }
-      });
-      row.append(createEl("span", { text: `${s} Stars` }), meter, createEl("span", { text: String(count) }));
-      bars.append(row);
+  const list = qs('[data-js="rev-list"]', root);
+
+  if (summary) summary.hidden = totalCount === 0;
+  if (totalCount > 0 && Number(p.avgRating) > 0) {
+    setText(qs('[data-js="rev-score"]', root), Number(p.avgRating).toFixed(1));
+    setText(
+      qs('[data-js="rev-count"]', root),
+      revs.length > 0 ? `Based on ${revs.length} verified reviews` : `Based on ${totalCount} customer ratings`
+    );
+    const scoreStars = qs('[data-js="rev-stars"]', root);
+    if (scoreStars) {
+      scoreStars.textContent = "";
+      scoreStars.append(createStarRow(p.avgRating));
     }
   }
 
-  const list = qs('[data-js="rev-list"]', root);
+  if (bars) {
+    bars.textContent = "";
+    bars.hidden = revs.length === 0;
+    if (revs.length > 0) {
+      for (let s = 5; s >= 1; s -= 1) {
+        const count = revs.filter((r) => Math.round(r.rating) === s).length;
+        const row = createEl("div", { className: "rev-bar-row" });
+        const meter = createEl("progress", {
+          className: "rev-bar-meter",
+          attrs: { max: String(revs.length), value: String(count) }
+        });
+        row.append(createEl("span", { text: `${s} Stars` }), meter, createEl("span", { text: String(count) }));
+        bars.append(row);
+      }
+    }
+  }
+
   if (!list) return;
   list.textContent = "";
   if (revs.length === 0) {
     list.append(createEl("p", {
       className: "pdp-buy__summary",
-      text: "No homeowner reviews posted for this model yet. Call (815) 909-5272 to ask a Shorewood technician about field reliability."
+      text: totalCount > 0
+        ? "Individual written reviews are not yet published for this model. Call (815) 909-5272 to speak with a Shorewood technician about field reliability."
+        : "No homeowner reviews have been posted for this model yet. Call (815) 909-5272 to ask a Shorewood technician about field reliability."
     }));
     return;
   }
