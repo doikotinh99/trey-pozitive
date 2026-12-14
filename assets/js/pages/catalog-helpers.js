@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa, setText, createEl } from "../core/dom.js?v=4.1.0";
-import { createIcon, matchesCriteria } from "../core/products-store.js?v=4.1.0";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=5.0.0";
+import { createIcon, matchesCriteria } from "../core/products-store.js?v=5.0.0";
 
 const DOCK_CATS = [
   ["all", "All Equipment", "icon-grid"],
@@ -160,7 +160,7 @@ export function renderStatusPanel(container, kind) {
     );
   } else {
     actions.append(
-      createEl("button", { className: "btn btn--purple", text: "Reset All Filters", attrs: { type: "button", "data-js": "filters-reset" } }),
+      createEl("button", { className: "btn btn--blue", text: "Reset All Filters", attrs: { type: "button", "data-js": "filters-reset" } }),
       createEl("a", { className: "btn btn--primary", text: "Call for Sizing Help", attrs: { href: "tel:+18159095272" } })
     );
   }

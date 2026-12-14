@@ -24,7 +24,7 @@
   background-color: var(--color-sun-soft);
 }
 
-.pdp-pill--lime {
+.pdp-pill--accent {
   color: var(--color-on-cyan-soft);
   background-color: var(--color-cyan-soft);
 }
@@ -217,8 +217,8 @@
   gap: var(--space-3);
   padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom, 0px));
   background-color: var(--color-white);
-  border-top: 2px solid var(--color-purple);
-  box-shadow: 0 -6px 20px rgba(79, 20, 127, 0.12);
+  border-top: 2px solid var(--color-blue);
+  box-shadow: 0 -6px 20px rgba(11, 37, 69, 0.12);
 }
 
 .pdp-mobile-bar__info {

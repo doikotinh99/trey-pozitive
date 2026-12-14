@@ -1,11 +1,11 @@
-/* Equipment Showroom V3 Purple Masthead, Search, Notice Strip & DOE Band */
+/* Equipment Showroom V5 Navy/Blue Masthead, Search, Notice Strip & DOE Band */
 
 .showroom-masthead {
   position: relative;
   overflow: hidden;
   padding-block: clamp(1.75rem, 4.5vw, 3.5rem);
   color: var(--color-white);
-  background: linear-gradient(132deg, var(--color-deep-purple) 0%, var(--color-purple) 100%);
+  background: linear-gradient(132deg, var(--color-navy) 0%, var(--color-blue) 100%);
 }
 
 .showroom-masthead .masthead__crumbs,
@@ -14,7 +14,7 @@
 }
 
 .showroom-masthead .masthead__crumbs [aria-current="page"] {
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .showroom-masthead__top {
@@ -57,7 +57,7 @@
   overflow: hidden;
   padding: 0.35rem;
   background-color: var(--color-white);
-  border: 2px solid var(--color-lime);
+  border: 2px solid var(--color-red-light);
   border-radius: 1.25rem;
 }
 
@@ -80,7 +80,7 @@
   width: 100%;
   padding: 0.25rem;
   border: 2px solid rgba(255, 255, 255, 0.35);
-  background-color: rgba(56, 12, 92, 0.55);
+  background-color: rgba(7, 26, 51, 0.55);
   border-radius: var(--radius-full);
 }
 
@@ -101,21 +101,21 @@
 
 .role-pill__btn--active {
   color: var(--color-charcoal);
-  background-color: var(--color-lime);
+  background-color: var(--color-red-light);
 }
 
 .pdp-topbar .role-pill {
-  border-color: var(--color-lilac-border);
+  border-color: var(--color-ice-border);
   background-color: var(--color-white);
 }
 
 .pdp-topbar .role-pill__btn {
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .pdp-topbar .role-pill__btn--active {
   color: var(--color-white);
-  background-color: var(--color-purple);
+  background-color: var(--color-blue);
 }
 
 .showroom-search {
@@ -152,8 +152,8 @@
   height: 2.15rem;
   padding: 0;
   border: 0;
-  color: var(--color-deep-purple);
-  background-color: var(--color-soft-lilac);
+  color: var(--color-navy);
+  background-color: var(--color-ice);
   border-radius: 50%;
   cursor: pointer;
 }
@@ -166,13 +166,13 @@
   padding-block: var(--space-3);
   font-size: var(--text-sm);
   color: var(--color-muted);
-  background-color: var(--color-soft-lilac);
-  border-bottom: 1px solid var(--color-lilac-border);
+  background-color: var(--color-ice);
+  border-bottom: 1px solid var(--color-ice-border);
 }
 
 .showroom-notice--employee {
-  background-color: var(--color-pale-lime);
-  border-bottom-color: var(--color-lime-border);
+  background-color: var(--color-cloud);
+  border-bottom-color: var(--color-red-border);
 }
 
 .showroom-notice__inner {
@@ -193,13 +193,13 @@
 
 .showroom-notice__copy .icon {
   margin-top: 0.1rem;
-  color: var(--color-purple);
+  color: var(--color-blue);
 }
 
 .showroom-notice__title {
   margin-right: 0.35rem;
   font-weight: 800;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .showroom-workspace {
@@ -237,13 +237,13 @@
   font-size: var(--text-sm);
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .view-toggle {
   display: none;
   padding: 0.2rem;
-  border: 1.5px solid var(--color-lilac-border);
+  border: 1.5px solid var(--color-ice-border);
   background-color: var(--color-white);
   border-radius: var(--radius-full);
 }
@@ -265,14 +265,14 @@
 
 .view-toggle__btn--active {
   color: var(--color-white);
-  background-color: var(--color-purple);
+  background-color: var(--color-blue);
 }
 
 .catalog-doe-grid { display: grid; grid-template-columns: 1fr; align-items: center; gap: var(--space-8); }
-.catalog-doe-card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); border: 1.5px solid var(--color-lilac-border); background-color: var(--color-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-sm); }
+.catalog-doe-card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-4); border: 1.5px solid var(--color-ice-border); background-color: var(--color-white); border-radius: var(--radius-xl); box-shadow: var(--shadow-sm); }
 .catalog-doe-card__map { width: 100%; border-radius: var(--radius-md); }
 .catalog-doe-card__legend { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); font-size: var(--text-xs); color: var(--color-muted); }
-.catalog-doe-card__legend strong { color: var(--color-deep-purple); }
+.catalog-doe-card__legend strong { color: var(--color-navy); }
 
 @media (min-width: 30rem) {
   .role-pill { display: inline-flex; align-self: flex-start; width: auto; }

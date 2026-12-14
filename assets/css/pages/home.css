@@ -1,11 +1,11 @@
-/* Home Section 1: Brand Impact Purple Hero ("Comfort has a new attitude.") */
+/* Home Section 1: Brand Impact Navy & Royal Blue Hero ("Comfort has a new attitude.") */
 
 .hero-impact {
   position: relative;
   overflow: hidden;
   padding-block: clamp(2.25rem, 5.5vw, 5.25rem) clamp(2.75rem, 6vw, 5.5rem);
   color: var(--color-white);
-  background: linear-gradient(132deg, var(--color-deep-purple) 0%, var(--color-purple) 64%, var(--color-deep-purple) 100%);
+  background: linear-gradient(132deg, var(--color-navy) 0%, var(--color-blue) 64%, var(--color-navy) 100%);
 }
 
 .hero-impact__ribbon-bg {
@@ -42,9 +42,9 @@
   color: var(--color-white);
 }
 
-.hero-impact__lime {
+.hero-impact__accent {
   display: inline-block;
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .hero-impact__lead {
@@ -89,7 +89,7 @@
 
 .hero-impact__trust svg {
   flex-shrink: 0;
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .hero-impact__stage {
@@ -140,7 +140,7 @@
   height: clamp(4.25rem, 8vw, 5.5rem);
   padding: 0.55rem;
   background-color: var(--color-white);
-  border: 3px solid var(--color-lime);
+  border: 3px solid var(--color-red-light);
   border-radius: 50%;
   box-shadow: var(--shadow-lg);
 }
@@ -160,16 +160,16 @@
   align-items: center;
   gap: 0.55rem;
   padding: 0.55rem 0.95rem;
-  border: 2px solid var(--color-lime);
+  border: 2px solid var(--color-red-light);
   color: var(--color-white);
-  background-color: var(--color-deep-purple-950);
+  background-color: var(--color-navy-950);
   border-radius: var(--radius-full);
   box-shadow: var(--shadow-lg);
 }
 
-.hero-focal__flame { color: var(--color-flame); }
+.hero-focal__flame { color: var(--color-red); }
 .hero-focal__snow { color: var(--color-white); }
-.hero-focal__leaf { color: var(--color-lime); }
+.hero-focal__leaf { color: var(--color-red-light); }
 
 .hero-focal__emblem-text {
   font-family: var(--font-display);

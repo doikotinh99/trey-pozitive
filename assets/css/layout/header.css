@@ -1,4 +1,4 @@
-/* Crisp White Header with Pozitive Logo, Purple Nav Accents & Flame-Orange Phone CTA */
+/* Crisp White Header with Pozitive Logo, Blue Nav Accents & Red 24/7 Phone CTA */
 
 .site-header {
   position: sticky;
@@ -43,7 +43,7 @@
   font-size: 1.02rem;
   font-weight: 900;
   letter-spacing: -0.02em;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .site-header__sub {
@@ -59,7 +59,7 @@
 .site-header__live-dot {
   width: 0.45rem;
   height: 0.45rem;
-  background-color: var(--color-leaf-green);
+  background-color: var(--color-red);
   border-radius: 50%;
 }
 
@@ -79,15 +79,15 @@
   padding: 0.35rem 0.65rem;
   white-space: nowrap;
   text-decoration: none;
-  color: var(--color-charcoal);
-  background-color: var(--color-flame);
+  color: var(--color-white);
+  background-color: var(--color-red);
   border-radius: var(--radius-full);
-  box-shadow: var(--shadow-flame);
+  box-shadow: var(--shadow-red);
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
 .call-badge:hover {
-  background-color: var(--color-warm-orange);
+  background-color: var(--color-red-hover);
   transform: translateY(-1px);
 }
 
@@ -95,7 +95,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-deep-purple);
+  color: var(--color-white);
 }
 
 .call-badge__text {
@@ -108,7 +108,8 @@
   display: none;
   font-size: 0.66rem;
   font-weight: 800;
-  color: var(--color-deep-purple);
+  color: var(--color-white);
+  opacity: 0.92;
 }
 
 .call-badge__num {
@@ -116,7 +117,7 @@
   font-size: 0.82rem;
   font-weight: 900;
   font-variant-numeric: tabular-nums;
-  color: var(--color-charcoal);
+  color: var(--color-white);
 }
 
 .site-header__toggle {
@@ -127,7 +128,7 @@
   height: 2.75rem;
   padding: 0;
   border: 1.5px solid var(--color-border-strong);
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
   background-color: var(--color-white);
   border-radius: var(--radius-md);
   cursor: pointer;
@@ -143,7 +144,7 @@
   overflow-y: auto;
   padding: var(--space-4);
   background-color: var(--color-white);
-  border-bottom: 2px solid var(--color-purple);
+  border-bottom: 2px solid var(--color-blue);
   box-shadow: var(--shadow-lg);
 }
 
@@ -184,12 +185,12 @@
 }
 
 .site-nav__link:hover {
-  color: var(--color-purple);
+  color: var(--color-blue);
 }
 
 .site-nav__link--active {
   font-weight: 800;
-  color: var(--color-purple);
+  color: var(--color-blue);
 }
 
 @media (min-width: 30rem) {
@@ -241,7 +242,7 @@
     bottom: 0.15rem;
     left: 0.6rem;
     height: 3px;
-    background-color: var(--color-purple);
+    background-color: var(--color-blue);
     border-radius: var(--radius-full);
   }
 }

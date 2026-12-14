@@ -2,30 +2,31 @@
 
 Static pure HTML5 / CSS3 / ES6+ frontend package for **Pozitive Heating & Cooling, Inc.** (`209 Brook Forest Ave, Shorewood, IL 60404`).
 
-This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V4 "POSITIVELY DIFFERENT"** complete redesign specification (`pozitive_complete_redesign_spec_v4.md`) across all 12 pages:
-- **Brand-Led Palette (`--pozitive-*` Logo-Derived Tokens, WCAG AA+ Verified):** Pozitive Purple (`#842DC0`), Deep Purple (`#4F147F`), Soft Lilac (`#F2E8FA`), Electric Lime (`#A6E51B` paired with Charcoal ink `#292333`), Leaf Green (`#58B92B` / `#1F5C11`), Pale Lime (`#F2F9DE`), Flame Orange (`#FF9700` paired with Charcoal ink `#292333`), Snow White (`#FFFFFF`), Soft Neutral (`#FAF8F4`), Charcoal Ink (`#292333`), and Muted Text (`#5A5366`).
-- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=4.1.0`.
-- **Global Chrome:** Deep-Purple slim announcement bar + crisp white sticky header with supplied Pozitive logo, purple active underline, Flame-Orange 24/7 phone CTA, and accessible submenus + bold Deep-Purple user-intent footer with sweeping lime/orange ribbon motif + compact 2-action mobile contact bar (`Call 24/7`, `Contact`).
-- **Home (`index.html` — 10-Section V4 Narrative):**
-  1. Deep-to-Pozitive Purple Brand-Impact Hero (*"Comfort has a new attitude."*) with orbital ribbons, organic masked technician photo, supplied Pozitive logo seal, and flame/snowflake/leaf emblem
+This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V5 Red, White & Blue** brand palette across all 12 pages:
+- **Brand-Led Palette (`--pozitive-*` Logo-Derived Tokens, WCAG AA+ Verified):** Royal Blue (`#1B4FA0`), Deep Navy (`#0B2545`), Ice Blue (`#EAF1FB`), Cloud (`#F4F7FB`), Brand Red (`#C8202F` paired with White `#FFFFFF` for primary CTAs), Light Red (`#FF8A8F` for dark-navy accents and charcoal-ink highlights), Soft Red (`#FDECEE` / `#8A1420`), Pure White (`#FFFFFF`), Neutral Surface (`#F8FAFC`), Charcoal Ink (`#1F2533`), and Muted Text (`#4F5B6B`).
+- **BEM Color Modifiers:** `--blue` (royal blue / mastheads / buttons), `--navy` (deep navy sections), `--ice` (soft ice-blue panels), `--red` (primary CTAs, urgent callouts, coupon stubs), `--accent` (light-red highlights on navy or dark-ink badges), and `--on-navy` (eyebrow stickers on navy).
+- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=5.0.0`.
+- **Global Chrome:** Soft ice-blue slim announcement bar + crisp white sticky header with recolored red/white/blue Pozitive logo, blue active underline, Brand Red 24/7 phone CTA, and accessible submenus + bold Deep-Navy user-intent footer with sweeping red/white ribbon motif + compact 2-action mobile contact bar (`Call 24/7`, `Contact`).
+- **Home (`index.html` — 10-Section Narrative):**
+  1. Navy-to-Royal-Blue Brand-Impact Hero (*"Comfort has a new attitude."*) with red/white orbital ribbons, organic masked technician photo, red/white/blue Pozitive logo seal, and emblem
   2. Full-width `HOT. COLD. FRESH. COMFORTABLE.` accessible CSS marquee (hover/focus pause + `prefers-reduced-motion` static fallback)
-  3. Asymmetric Three Service Worlds (`HEATING` Flame-Orange dominant, `COOLING` Deep-Purple/Snow-White, `FRESH AIR` Pale-Lime/Leaf-Green)
-  4. *"Inside a more comfortable home"* full-width interior photo + airflow ribbon + 4 connected comfort nodes (*"Comfort is more than temperature. It's the air moving through every room."*)
+  3. Asymmetric Three Service Worlds (`HEATING` Brand-Red dominant with crisp white text, `COOLING` Deep-Navy/White, `FRESH AIR` Cloud/Red-accent)
+  4. *"Inside a more comfortable home"* full-width interior photo + red/white airflow ribbon + 4 connected comfort nodes (*"Comfort is more than temperature. It's the air moving through every room."*)
   5. *"The people behind the comfort"* asymmetric technician story
   6. Dedicated Sheet Metal feature (*"Made to fit. Built to flow."*)
-  7. Bold Deep-Purple campaign poster offer (`$75 OFF`, `CLEANAIR75` with Copy Code)
+  7. Bold Deep-Navy campaign poster offer (`$75 OFF`, `CLEANAIR75` with Copy Code)
   8. *"Local roots. Real comfort."* compact typographic directory of 9 communities with Shorewood HQ highlight
   9. Customer Voice oversized editorial pull-quote + 2 compact neighbor excerpts (verbatim Mark D., Lauren & Brian T., Sandra K.)
-  10. Flame-Orange final action (*"Let's get your comfort back."*)
-- **Equipment Showroom (`pages/products.html`):** Bold purple showroom masthead (*"Find the right system for your home."*), Homeowner View / Field Tech Portal mode switch, live search with clear button, sticky filter sidebar (mobile drawer), URL `?category=` persistence, 2-Column Grid / Spec Rows toggle, Illinois DOE North Region explainer, and Manual J sizing callout.
+  10. Brand-Red final action (*"Let's get your comfort back."*) with crisp white text and blue/white CTAs
+- **Equipment Showroom (`pages/products.html`):** Bold navy/blue showroom masthead (*"Find the right system for your home."*), Homeowner View / Field Tech Portal mode switch, live search with clear button, sticky filter sidebar (mobile drawer), URL `?category=` persistence, 2-Column Grid / Spec Rows toggle, Illinois DOE North Region explainer, and Manual J sizing callout.
 - **Product Detail (`pages/product-detail.html`):** Contextual breadcrumb & role bar, 50/50 gallery & variant buy box, 4-column KPI strip, 3-panel technical accordion, verified reviews, Field Tech panel, and related equipment.
 - **Purpose-Built Inner Pages:**
-  - `pages/services.html`: Purple masthead (*"Comfort problems? Start with the right team."*), sticky numbered index (`01`–`08`), eight alternating visual chapters, and separated dealer/IAQ/repaired brand tiers.
-  - `pages/support.html`: Calm white/purple Answer Desk with airflow ribbon graphic, prominent Gas/CO emergency safety banner, homeowner-safe troubleshooting accordion (with explicit stop-and-call guidance), 6 numbered guides, Product Knowledge on soft lilac, and related resource links.
-  - `pages/special-offers.html`: Purple campaign hero (*"Good comfort. Better offers."*), Deep-Purple featured `$75.00 Off` (`CLEANAIR75`) poster block with IAQ link, 4 isolated-print/copyable vouchers (`POZINSTALL100`, `CLEANAIR75`, `TUNEUP25`, `REPAIR20`), Illinois utility rebate guidance with eligibility disclosure, and Phone/Financing/Services CTA.
-  - `pages/financing.html`: Clean white/lilac intro (*"A comfortable home should feel within reach."*), 3 payment paths (without fabricated rates/lenders), 4-step exploration timeline, eligible project types, accepted payments, and prominent APR/terms/credit-approval disclosure.
-  - `pages/about.html`: Editorial photo intro (*"Good people. Better home comfort."*) with purple/lime graphic accent, local story, 4 qualifications, oversized editorial pull-quote reviews, varied-size lightbox photo gallery, and 9-community Shorewood HQ directory.
-  - `pages/contact.html`: Purple masthead (*"Talk to your local comfort team."*), Flame-Orange phone action, direct email, Google Maps directions link, and 5-point call preparation checklist.
+  - `pages/services.html`: Blue/navy masthead (*"Comfort problems? Start with the right team."*), sticky numbered index (`01`–`08`), eight alternating visual chapters, and separated dealer/IAQ/repaired brand tiers.
+  - `pages/support.html`: Calm white/blue Answer Desk with red/blue airflow ribbon graphic, prominent Gas/CO emergency safety banner, homeowner-safe troubleshooting accordion (with explicit stop-and-call guidance), 6 numbered guides, Product Knowledge on soft ice-blue, and related resource links.
+  - `pages/special-offers.html`: Blue/navy campaign hero (*"Good comfort. Better offers."*), Deep-Navy featured `$75.00 Off` (`CLEANAIR75`) poster block with IAQ link, 4 isolated-print/copyable vouchers (`POZINSTALL100`, `CLEANAIR75`, `TUNEUP25`, `REPAIR20`), Illinois utility rebate guidance with eligibility disclosure, and Phone/Financing/Services CTA.
+  - `pages/financing.html`: Clean white/ice-blue intro (*"A comfortable home should feel within reach."*), 3 payment paths (without fabricated rates/lenders), 4-step exploration timeline, eligible project types, accepted payments, and prominent APR/terms/credit-approval disclosure.
+  - `pages/about.html`: Editorial photo intro (*"Good people. Better home comfort."*) with blue/red graphic accent, local story, 4 qualifications, oversized editorial pull-quote reviews, varied-size lightbox photo gallery, and 9-community Shorewood HQ directory.
+  - `pages/contact.html`: Blue/navy masthead (*"Talk to your local comfort team."*), Brand-Red phone action, direct email, Google Maps directions link, and 5-point call preparation checklist.
   - `pages/glossary.html`: Live searchable HVAC glossary with topic filters + open editorial FAQ section.
   - `pages/privacy-policy.html` & `pages/sitemap.html`: Preserved legal copy and verified route directory.
 
@@ -57,12 +58,12 @@ This branch maintains **100% schema parity** with the shared multi-branch HVAC b
       layout/                     # grid.css, announcement.css, header.css, footer.css
       components/                 # button.css, card.css, dropdown.css, floating-bar.css, accordion.css, tabs.css, weather-motifs.css, coupon.css, lightbox.css, catalog-emp.css
       pages/                      # home.css, home-divisions.css, home-sections.css, home-coverage.css, catalog-layout.css, catalog-filters.css, catalog-cards.css, product-detail.css, product-detail-buy.css, product-detail-sections.css, services.css, support.css, special-offers.css, financing.css, about.css, info-pages.css
-      main.css                    # Shared base, layout, and component imports (?v=4.0.0)
+      main.css                    # Shared base, layout, and component imports (?v=5.0.0)
     js/
       core/                       # config.js, dom.js, events.js, utils.js, products-store.js
       components/                 # menu.js, scroll-ui.js, accordion.js, tabs.js, coupon-print.js, lightbox.js, catalog-emp.js
       pages/                      # catalog-cards.js, catalog-helpers.js, catalog-page.js, pdp-editorial.js, pdp-reviews.js, pdp-render.js, product-detail.js, glossary.js
-      main.js                     # Application entry point (?v=4.0.0)
+      main.js                     # Application entry point (?v=5.0.0)
     icons/
       sprite.svg                  # SVG <symbol> icon sprite using currentColor
     images/                       # Pozitive logo.png, optimized .webp HVAC photography, and DOE regional map

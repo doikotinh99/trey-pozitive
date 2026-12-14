@@ -20,7 +20,7 @@
 }
 
 .showroom-card:hover {
-  border-color: var(--color-purple);
+  border-color: var(--color-blue);
   box-shadow: var(--shadow-md);
   transform: translateY(-3px);
 }
@@ -103,7 +103,7 @@
 }
 
 .showroom-card__rating-star {
-  color: var(--color-flame);
+  color: var(--color-red);
 }
 
 .showroom-card__rating-count {

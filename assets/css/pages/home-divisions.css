@@ -24,21 +24,31 @@
 }
 
 .world-feature--heating {
-  color: var(--color-charcoal);
-  background-color: var(--color-flame);
+  color: var(--color-white);
+  background-color: var(--color-red);
   border-radius: 2.5rem 0.75rem 2.5rem 0.75rem;
+}
+
+.world-feature--heating .text-action {
+  color: var(--color-white);
+  border-bottom-color: var(--color-white);
+}
+
+.world-feature--heating .text-action:hover {
+  color: var(--color-ice);
+  border-bottom-color: var(--color-ice);
 }
 
 .world-feature--cooling {
   color: var(--color-white);
-  background-color: var(--color-deep-purple);
+  background-color: var(--color-navy);
   border-radius: 0.75rem 2.5rem 0.75rem 2.5rem;
 }
 
 .world-feature--fresh {
   color: var(--color-charcoal);
-  background-color: var(--color-pale-lime);
-  border: 2px solid var(--color-leaf-green);
+  background-color: var(--color-cloud);
+  border: 2px solid var(--color-red);
   border-radius: 2rem 2rem 0.75rem 2rem;
 }
 
@@ -133,7 +143,7 @@
 .inside-canvas__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(56, 12, 92, 0.16) 0%, rgba(56, 12, 92, 0.72) 100%);
+  background: linear-gradient(180deg, rgba(7, 26, 51, 0.16) 0%, rgba(7, 26, 51, 0.72) 100%);
   pointer-events: none;
 }
 
@@ -151,7 +161,7 @@
   gap: var(--space-3);
   padding: var(--space-5);
   color: var(--color-white);
-  background-color: var(--color-deep-purple);
+  background-color: var(--color-navy);
 }
 
 .inside-node {
@@ -169,7 +179,7 @@
 }
 
 .inside-node__dot--heat {
-  background-color: var(--color-flame);
+  background-color: var(--color-red);
 }
 
 .inside-node__dot--cool {
@@ -177,11 +187,11 @@
 }
 
 .inside-node__dot--air {
-  background-color: var(--color-lime);
+  background-color: var(--color-red-light);
 }
 
 .inside-node__dot--ctrl {
-  background-color: var(--color-warm-orange);
+  background-color: var(--color-red-hover);
 }
 
 .inside-node__title {

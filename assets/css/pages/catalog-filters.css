@@ -37,7 +37,7 @@
   position: fixed;
   inset: 0;
   z-index: 190;
-  background-color: rgba(56, 12, 92, 0.55);
+  background-color: rgba(7, 26, 51, 0.55);
 }
 
 .filter-sheet-backdrop[hidden] {
@@ -201,7 +201,7 @@
 }
 
 .filter-chip--reset {
-  border-color: var(--color-flame-border);
+  border-color: var(--color-red-border);
   color: var(--color-on-coral-soft);
   background-color: var(--color-coral-soft);
 }

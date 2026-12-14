@@ -1,4 +1,4 @@
-/* Financing Page V3: Calm White/Lilac Composition, Clear Payment Paths & Disclosure */
+/* Financing Page V5: Calm White/Ice-Blue Composition, Clear Payment Paths & Disclosure */
 
 .fin-hero-motif {
   position: relative;
@@ -6,8 +6,8 @@
   flex-direction: column;
   gap: var(--space-3);
   padding: clamp(1.5rem, 3vw, 2.25rem);
-  border: 1.5px solid var(--color-lilac-border);
-  background: linear-gradient(155deg, var(--color-soft-lilac) 0%, var(--color-white) 100%);
+  border: 1.5px solid var(--color-ice-border);
+  background: linear-gradient(155deg, var(--color-ice) 0%, var(--color-white) 100%);
   border-radius: 2rem 0.75rem 2.25rem 0.75rem;
   box-shadow: var(--shadow-md);
 }
@@ -21,7 +21,7 @@
   font-size: var(--text-sm);
   font-weight: 700;
   line-height: 1.55;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .payment-paths {
@@ -44,15 +44,15 @@
 }
 
 .path-col--featured {
-  border-color: var(--color-deep-purple);
+  border-color: var(--color-navy);
   color: var(--color-white);
-  background: linear-gradient(155deg, var(--color-deep-purple) 0%, var(--color-purple) 100%);
+  background: linear-gradient(155deg, var(--color-navy) 0%, var(--color-blue) 100%);
   box-shadow: var(--shadow-lg);
 }
 
-.path-col--lime {
-  border-color: var(--color-lime-border);
-  background-color: var(--color-pale-lime);
+.path-col--accent {
+  border-color: var(--color-red-border);
+  background-color: var(--color-cloud);
 }
 
 .path-col__title {
@@ -82,7 +82,7 @@
 }
 
 .path-col--featured .card__bullet-item .icon {
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .fin-timeline {
@@ -91,7 +91,7 @@
   gap: var(--space-6);
   margin-top: var(--space-8);
   padding-top: var(--space-6);
-  border-top: 3px solid var(--color-purple);
+  border-top: 3px solid var(--color-blue);
 }
 
 .fin-step {
@@ -110,8 +110,8 @@
   font-family: var(--font-display);
   font-size: 1.2rem;
   font-weight: 900;
-  color: var(--color-deep-purple);
-  background-color: var(--color-soft-lilac);
+  color: var(--color-navy);
+  background-color: var(--color-ice);
   border-radius: 0.9rem;
 }
 
@@ -157,25 +157,25 @@
 
 .payment-pill {
   padding: 0.4rem 0.95rem;
-  border: 1.5px solid var(--color-lilac-border);
+  border: 1.5px solid var(--color-ice-border);
   font-size: var(--text-xs);
   font-weight: 800;
-  color: var(--color-deep-purple);
-  background-color: var(--color-soft-lilac);
+  color: var(--color-navy);
+  background-color: var(--color-ice);
   border-radius: var(--radius-full);
 }
 
-.payment-pill--lime {
-  border-color: var(--color-lime-border);
-  color: var(--color-leaf-ink);
-  background-color: var(--color-pale-lime);
+.payment-pill--accent {
+  border-color: var(--color-red-border);
+  color: var(--color-red-ink);
+  background-color: var(--color-cloud);
 }
 
 .fin-disclosure-box {
   margin-top: var(--space-8);
   padding: clamp(1.25rem, 3vw, 1.85rem);
-  border: 1.5px solid var(--color-lilac-border);
-  border-left: 6px solid var(--color-deep-purple);
+  border: 1.5px solid var(--color-ice-border);
+  border-left: 6px solid var(--color-navy);
   background-color: var(--color-white);
   border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
 }
@@ -185,7 +185,7 @@
   font-weight: 900;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .fin-disclosure-box__text {

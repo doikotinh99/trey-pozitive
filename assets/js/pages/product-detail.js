@@ -1,8 +1,8 @@
 "use strict";
 
-import { qs, qsa, setText, createEl } from "../core/dom.js?v=4.1.0";
-import { delegate } from "../core/events.js?v=4.1.0";
-import { getQueryParam } from "../core/utils.js?v=4.1.0";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=5.0.0";
+import { delegate } from "../core/events.js?v=5.0.0";
+import { getQueryParam } from "../core/utils.js?v=5.0.0";
 import {
   createStarRow,
   getFallbackImage,
@@ -10,8 +10,8 @@ import {
   loadProducts,
   setRoleMode,
   showToast
-} from "../core/products-store.js?v=4.1.0";
-import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=4.1.0";
+} from "../core/products-store.js?v=5.0.0";
+import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=5.0.0";
 
 function syncPdpRole(root, role) {
   for (const btn of qsa('[data-js="role-btn"]', root)) {
@@ -32,7 +32,7 @@ function showPdpStatus(root, title, message) {
   );
   const actions = createEl("div", { className: "catalog-empty__actions" });
   actions.append(
-    createEl("a", { className: "btn btn--purple", text: "Browse Equipment Showroom", attrs: { href: "./products.html" } }),
+    createEl("a", { className: "btn btn--blue", text: "Browse Equipment Showroom", attrs: { href: "./products.html" } }),
     createEl("a", { className: "btn btn--primary", text: "Call (815) 909-5272", attrs: { href: "tel:+18159095272" } })
   );
   status.append(actions);

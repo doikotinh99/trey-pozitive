@@ -1,11 +1,11 @@
-/* Bold Deep-Purple Pozitive Footer Organized by User Intent */
+/* Bold Deep-Navy Pozitive Footer Organized by User Intent */
 
 .site-footer {
   position: relative;
   overflow: hidden;
   padding-bottom: 5.5rem;
   color: var(--color-white);
-  background-color: var(--color-deep-purple);
+  background-color: var(--color-navy);
 }
 
 .footer-ribbon {
@@ -57,7 +57,7 @@
 .site-footer__brand-title {
   font-size: 1rem;
   font-weight: 900;
-  color: var(--color-deep-purple);
+  color: var(--color-navy);
 }
 
 .site-footer__brand-loc {
@@ -86,7 +86,7 @@
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .site-footer__phone {
@@ -98,11 +98,11 @@
   font-weight: 900;
   font-variant-numeric: tabular-nums;
   text-decoration: none;
-  color: var(--color-flame);
+  color: var(--color-red);
 }
 
 .site-footer__phone:hover {
-  color: var(--color-warm-orange);
+  color: var(--color-red-hover);
 }
 
 .site-footer__email {
@@ -118,7 +118,7 @@
 }
 
 .site-footer__email:hover {
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .site-footer__hours {
@@ -139,7 +139,7 @@
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 .site-footer__list {
@@ -186,7 +186,7 @@
 }
 
 .site-footer__legal-link:hover {
-  color: var(--color-lime);
+  color: var(--color-red-light);
 }
 
 @media (min-width: 48rem) {

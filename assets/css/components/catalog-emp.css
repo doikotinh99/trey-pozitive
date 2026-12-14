@@ -159,7 +159,7 @@
 }
 
 .star-row__on {
-  color: var(--color-flame);
+  color: var(--color-red);
 }
 
 .star-row__off {
