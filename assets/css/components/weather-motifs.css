@@ -9,20 +9,6 @@
   }
 }
 
-@keyframes ribbon-flow {
-  from {
-    stroke-dashoffset: 44;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-.ribbon-flow-line {
-  stroke-dasharray: 10 8;
-  animation: ribbon-flow 4s linear infinite;
-}
-
 /* Section 2: HOT. COLD. FRESH. COMFORTABLE. Marquee Band */
 .brand-marquee {
   overflow: hidden;

@@ -12,11 +12,6 @@
   box-shadow: var(--shadow-md);
 }
 
-.fin-hero-motif__ribbon {
-  width: 100%;
-  height: auto;
-}
-
 .fin-hero-motif__note {
   font-size: var(--text-sm);
   font-weight: 700;

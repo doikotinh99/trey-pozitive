@@ -27,8 +27,9 @@
 }
 
 .site-header__logo {
-  width: 2.55rem;
-  height: 2.55rem;
+  width: auto;
+  max-width: 8rem;
+  height: 3.25rem;
   object-fit: contain;
 }
 
@@ -196,7 +197,7 @@
 @media (min-width: 30rem) {
   .site-header__inner { gap: var(--space-3); min-height: 4.75rem; }
   .site-header__brand { gap: 0.6rem; }
-  .site-header__logo { width: 3.1rem; height: 3.1rem; }
+  .site-header__logo { height: 4.15rem; max-width: 11rem; }
   .site-header__name { font-size: 1.18rem; }
   .site-header__sub { display: inline-flex; }
   .call-badge { gap: 0.45rem; padding: 0.35rem 0.95rem; }

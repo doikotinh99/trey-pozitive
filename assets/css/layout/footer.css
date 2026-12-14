@@ -8,16 +8,6 @@
   background-color: var(--color-navy);
 }
 
-.footer-ribbon {
-  position: absolute;
-  top: -1rem;
-  right: -2rem;
-  width: min(72vw, 34rem);
-  height: auto;
-  opacity: 0.2;
-  pointer-events: none;
-}
-
 .site-footer__main {
   position: relative;
   z-index: 1;
