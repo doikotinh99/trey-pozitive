@@ -1,11 +1,11 @@
 # Frontend Handoff Documentation
 
-Static pure HTML5 / CSS3 / ES6+ frontend package for **Pozitive Heating & Cooling, Inc.** (`209 Brook Forest Ave, Shorewood, IL 60404`).
+Static pure HTML5 / CSS3 / ES6+ frontend package for **Pozitive Heating & Cooling, Inc.** (`920 Geneva St, Shorewood, IL 60404`).
 
 This branch maintains **100% schema parity** with the shared multi-branch HVAC backend product contract (`HVAC_PRODUCTS`, 32 fields) while implementing the **V5 Red, White & Blue** brand palette across all 12 pages:
 - **Brand-Led Palette (`--pozitive-*` Logo-Derived Tokens, WCAG AA+ Verified):** Royal Blue (`#1B4FA0`), Deep Navy (`#0B2545`), Ice Blue (`#EAF1FB`), Cloud (`#F4F7FB`), Brand Red (`#C8202F` paired with White `#FFFFFF` for primary CTAs), Light Red (`#FF8A8F` for dark-navy accents and charcoal-ink highlights), Soft Red (`#FDECEE` / `#8A1420`), Pure White (`#FFFFFF`), Neutral Surface (`#F8FAFC`), Charcoal Ink (`#1F2533`), and Muted Text (`#4F5B6B`).
 - **BEM Color Modifiers:** `--blue` (royal blue / mastheads / buttons), `--navy` (deep navy sections), `--ice` (soft ice-blue panels), `--red` (primary CTAs, urgent callouts, coupon stubs), `--accent` (light-red highlights on navy or dark-ink badges), and `--on-navy` (eyebrow stickers on navy).
-- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=5.3.0`.
+- **Asset Cache-Busting:** Every stylesheet `<link>`, CSS `@import`, `<script type="module">`, and relative ES module `import` carries `?v=5.4.0`.
 - **Global Chrome:** Soft ice-blue slim announcement bar + crisp white sticky header with recolored red/white/blue Pozitive logo, blue active underline, Brand Red 24/7 phone CTA, and accessible submenus + bold Deep-Navy user-intent footer with sweeping red/white ribbon motif + compact 2-action mobile contact bar (`Call 24/7`, `Contact`).
 - **Home (`index.html` — 10-Section Narrative):**
   1. Navy-to-Royal-Blue Brand-Impact Hero (*"Comfort has a new attitude."*) with red/white orbital ribbons, organic masked technician photo, red/white/blue Pozitive logo seal, and emblem
@@ -58,12 +58,12 @@ This branch maintains **100% schema parity** with the shared multi-branch HVAC b
       layout/                     # grid.css, announcement.css, header.css, footer.css
       components/                 # button.css, card.css, dropdown.css, floating-bar.css, accordion.css, tabs.css, weather-motifs.css, impact-motion.css, action-deck.css, logo-watermark.css, coupon.css, lightbox.css, catalog-emp.css
       pages/                      # home.css, home-divisions.css, home-sections.css, home-coverage.css, catalog-layout.css, catalog-filters.css, catalog-cards.css, product-detail.css, product-detail-buy.css, product-detail-sections.css, services.css, support.css, special-offers.css, financing.css, about.css, info-pages.css
-      main.css                    # Shared base, layout, and component imports (?v=5.3.0)
+      main.css                    # Shared base, layout, and component imports (?v=5.4.0)
     js/
       core/                       # config.js, dom.js, events.js, utils.js, products-store.js
       components/                 # menu.js, scroll-ui.js, accordion.js, tabs.js, coupon-print.js, lightbox.js, catalog-emp.js, reveal.js
       pages/                      # catalog-cards.js, catalog-helpers.js, catalog-page.js, pdp-editorial.js, pdp-reviews.js, pdp-render.js, product-detail.js, glossary.js
-      main.js                     # Application entry point (?v=5.3.0)
+      main.js                     # Application entry point (?v=5.4.0)
     icons/
       sprite.svg                  # SVG <symbol> icon sprite using currentColor
     images/                       # Pozitive logo.png, optimized .webp HVAC photography, and DOE regional map

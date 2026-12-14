@@ -1,8 +1,8 @@
 "use strict";
 
-import { qs, qsa, setText, createEl } from "../core/dom.js?v=5.3.0";
-import { delegate } from "../core/events.js?v=5.3.0";
-import { getQueryParam } from "../core/utils.js?v=5.3.0";
+import { qs, qsa, setText, createEl } from "../core/dom.js?v=5.4.0";
+import { delegate } from "../core/events.js?v=5.4.0";
+import { getQueryParam } from "../core/utils.js?v=5.4.0";
 import {
   createStarRow,
   getFallbackImage,
@@ -10,8 +10,8 @@ import {
   loadProducts,
   setRoleMode,
   showToast
-} from "../core/products-store.js?v=5.3.0";
-import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=5.3.0";
+} from "../core/products-store.js?v=5.4.0";
+import { renderPdpBuyBox, renderPdpMedia, renderPdpSections } from "./pdp-render.js?v=5.4.0";
 
 function syncPdpRole(root, role) {
   for (const btn of qsa('[data-js="role-btn"]', root)) {
