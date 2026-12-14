@@ -1,6 +1,7 @@
 /* Slim Local 24/7 Dispatch Strip in Soft Ice-Blue */
 
 .announcement-bar {
+  display: none;
   font-size: var(--text-xs);
   font-weight: 700;
   color: var(--color-navy);
@@ -55,6 +56,10 @@
 }
 
 @media (min-width: 48rem) {
+  .announcement-bar {
+    display: block;
+  }
+
   .announcement-bar__meta,
   .announcement-bar__sep {
     display: inline;

@@ -21,13 +21,33 @@
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px);
 }
 
 .btn--lg {
   min-height: 3.2rem;
   padding: 0.78rem 1.65rem;
   font-size: var(--text-base);
+}
+
+.btn--xl {
+  min-height: 3.55rem;
+  padding: 0.92rem 1.95rem;
+  font-size: clamp(0.98rem, 0.94rem + 0.25vw, 1.08rem);
+  letter-spacing: -0.01em;
+}
+
+.btn--white-pop {
+  border-color: var(--color-white);
+  color: var(--color-navy);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-md);
+}
+
+.btn--white-pop:hover {
+  border-color: var(--color-ice);
+  color: var(--color-red);
+  background-color: var(--color-ice);
 }
 
 .btn--full {

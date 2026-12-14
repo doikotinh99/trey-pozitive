@@ -1,7 +1,7 @@
 "use strict";
 
-import { qsa } from "../core/dom.js?v=5.0.0";
-import { delegate } from "../core/events.js?v=5.0.0";
+import { qsa } from "../core/dom.js?v=5.2.0";
+import { delegate } from "../core/events.js?v=5.2.0";
 
 /**
  * Initializes all accessible accordions on the page via event delegation.

@@ -57,7 +57,7 @@
   overflow: hidden;
   padding: 0.35rem;
   background-color: var(--color-white);
-  border: 2px solid var(--color-red-light);
+  border: 2px solid var(--color-white);
   border-radius: 1.25rem;
 }
 
@@ -100,8 +100,8 @@
 }
 
 .role-pill__btn--active {
-  color: var(--color-charcoal);
-  background-color: var(--color-red-light);
+  color: var(--color-white);
+  background-color: var(--color-red);
 }
 
 .pdp-topbar .role-pill {

@@ -1,7 +1,7 @@
 "use strict";
 
-import { qs, qsa } from "../core/dom.js?v=5.0.0";
-import { on, delegate } from "../core/events.js?v=5.0.0";
+import { qs, qsa } from "../core/dom.js?v=5.2.0";
+import { on, delegate } from "../core/events.js?v=5.2.0";
 
 const DESKTOP_MEDIA_QUERY = "(min-width: 64rem)";
 const HOVER_CLOSE_DELAY_MS = 130;
@@ -120,6 +120,10 @@ export function initMobileMenu() {
   on(document, "click", (event) => {
     if (event.target instanceof Node && !header.contains(event.target)) {
       closeAllSubmenus(navPanel);
+      if (!mediaQuery.matches && toggleBtn.getAttribute("aria-expanded") === "true") {
+        toggleBtn.setAttribute("aria-expanded", "false");
+        navPanel.hidden = true;
+      }
     }
   });
 
